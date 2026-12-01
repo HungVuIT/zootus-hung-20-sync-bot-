@@ -1,8 +1,8 @@
-13:40:15 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
-13:40:15 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
-13:52:11 WARNING generate_content failed (503); retry 1/3 in 5s
-13:52:36 WARNING generate_content failed (503); retry 2/3 in 10s
-13:52:55 ERROR   Run aborted: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+21:03:10 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
+21:03:10 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+21:04:16 WARNING generate_content failed (503); retry 1/3 in 5s
+21:04:31 WARNING generate_content failed (503); retry 2/3 in 10s
+21:04:42 ERROR   Run aborted: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
 Traceback (most recent call last):
   File "/app/main.py", line 261, in main
     return run_ask(args.ask, settings)

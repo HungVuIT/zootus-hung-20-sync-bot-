@@ -63,6 +63,10 @@
     "chunks_est": 2,
     "content_hash": "ddbb6f8e46444c4473e2fd4d5e6a2ba983f5ebf4fa4f1f297179d67a669d167d"
   },
+  "how-to-display-datadog-dashboards-on-optisigns": {
+    "chunks_est": 5,
+    "content_hash": "c5d897154abb28e70b7fa8a835315ab90a2cbae62178a6a7da84ce8a9d6d167a"
+  },
   "how-to-display-microsoft-power-bi-dashboards-reports-with-optisigns": {
     "chunks_est": 8,
     "content_hash": "a76d4cf22836afe804099dc8e6d6b425081bb75180edaadcd6cfaba3e4c722b1"
@@ -171,6 +175,10 @@
     "chunks_est": 3,
     "content_hash": "5f966712ed32c682166846c479cafad3503f8cb70e599f7dac0761d9b1d65270"
   },
+  "how-to-use-the-25live-app": {
+    "chunks_est": 6,
+    "content_hash": "a2023a75f1da2e59e56754e2922d71885c785c29777bc4567d37826922e098ab"
+  },
   "how-to-use-the-advanced-website-app": {
     "chunks_est": 5,
     "content_hash": "523a2b03af2d5995efb6c385fdecf41443fc84f4a8fce60a2518f5b506d7904b"
@@ -182,10 +190,6 @@
   "how-to-use-the-cap-alert-app": {
     "chunks_est": 6,
     "content_hash": "d63e7968e24ea90f2c36e6352ecacd0f9af0bbf74d33ba770a67f347f040033c"
-  },
-  "how-to-use-the-cbc-news-app": {
-    "chunks_est": 2,
-    "content_hash": "759118283f7ca85fc4efd7ed499e1a85c41ccb3eba6bb9fb70b929155d23368e"
   },
   "how-to-use-the-cnn-wall-app": {
     "chunks_est": 2,
@@ -212,8 +216,8 @@
     "content_hash": "16586d6a1264f6efb7f90acc419d178002e2d1685f6e74c7385ea05b1d2dd6ed"
   },
   "how-to-use-the-dropbox-app": {
-    "chunks_est": 3,
-    "content_hash": "91b5ce5a7ce092138875fad38c2a02947137dbbbe64d3fb866eca500ec99ccb3"
+    "chunks_est": 6,
+    "content_hash": "9566658679c0c811ae910a850d6aa4386a0fad60f2f9cf2baedce3267125ae65"
   },
   "how-to-use-the-emergency-feed-app": {
     "chunks_est": 3,
@@ -279,13 +283,9 @@
     "chunks_est": 2,
     "content_hash": "7c06853316f43846a5f95153c62860c75257f6c83450b202c7f1b006b0606aba"
   },
-  "how-to-use-the-on-this-day-app": {
-    "chunks_est": 2,
-    "content_hash": "80fd6a5d242f62cec36601be03992c502cca21593392b7e6bf0c7db90828418d"
-  },
   "how-to-use-the-onedrive-app": {
-    "chunks_est": 4,
-    "content_hash": "f3ab31810c855bf9072b1913de017912a5a6264d70c81e2a242480c488b142d5"
+    "chunks_est": 6,
+    "content_hash": "90fdc26f53b24448cba8fddf9a7dc9aedf3f1464a17629c58f6ee6931af090f2"
   },
   "how-to-use-the-simple-calendar-app": {
     "chunks_est": 2,
@@ -294,10 +294,6 @@
   "how-to-use-the-simple-clock-app": {
     "chunks_est": 3,
     "content_hash": "16fca5db71cac1251d1a2c3a2a5094eb52be7b54d000fe6219bb13079f62039e"
-  },
-  "how-to-use-the-social-mix-app": {
-    "chunks_est": 3,
-    "content_hash": "d2a1e3a1d42db299e063b11ecd34dc982b77bead39f150e49b68607bebaf1387"
   },
   "how-to-use-the-stock-app": {
     "chunks_est": 2,
@@ -378,6 +374,10 @@
   "optisigns-getting-started-guide": {
     "chunks_est": 2,
     "content_hash": "c7645109f5e268cd633b9bfd532af896874c56d277a8407823ac9ee09c876a95"
+  },
+  "optisigns-meeting-viewer-for-zoom": {
+    "chunks_est": 7,
+    "content_hash": "6b4472a50538858ed84a405674a285d2d5dadd77c690041ed71dc412cc2b8f9c"
   },
   "optisigns-pro-promax-player-troubleshooting-guide": {
     "chunks_est": 5,
