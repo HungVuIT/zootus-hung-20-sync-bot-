@@ -35,6 +35,10 @@
     "chunks_est": 4,
     "content_hash": "3e90fb281d5aea5766250d723b4f699c1e59a2af5359647c58a514764439ca63"
   },
+  "how-to-contact-optisigns-support": {
+    "chunks_est": 1,
+    "content_hash": "6f9c7cf2f5f01d41bd377e025d0c02540c4b2f19e49b689d2eda4aa7b2669a1f"
+  },
   "how-to-create-and-use-qr-code-call-to-action-app": {
     "chunks_est": 2,
     "content_hash": "b3cb84c24cb4c073e54783cb6951cb34deef0fb1cf748682b2df2da4e9b4bbae"
@@ -86,6 +90,10 @@
   "how-to-play-licensed-background-music-on-digital-signs-with-optisound": {
     "chunks_est": 4,
     "content_hash": "415499fdc8a18baa9e7b47f50f6e7f61107282317d359c2f8c036bd19c968485"
+  },
+  "how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time": {
+    "chunks_est": 4,
+    "content_hash": "218858a94e14a2852d632a9c0ddd97fa506b561fee9cf3282df5048f6f538f47"
   },
   "how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks": {
     "chunks_est": 7,
@@ -271,10 +279,6 @@
     "chunks_est": 4,
     "content_hash": "d9abd0bd48acf1f2addcc66723914179670c3405ffe9451cbb76c3eabc7ce679"
   },
-  "how-to-use-the-mindmeister-app": {
-    "chunks_est": 2,
-    "content_hash": "48d47f22c13f429bd7fc70a1801c0ab2ab10c36f2b81ff38c6d2c5a09c52ce68"
-  },
   "how-to-use-the-new-york-times-app": {
     "chunks_est": 2,
     "content_hash": "16786109a4de20c98373b8b0de2b89294aa79853aa355314b6c15ff991319278"
@@ -298,10 +302,6 @@
   "how-to-use-the-stock-app": {
     "chunks_est": 2,
     "content_hash": "526572f31cd731d9bae2f23e040cda5d9956eb43ad27e3b211400e56e8da1ff1"
-  },
-  "how-to-use-the-taggbox-display-app": {
-    "chunks_est": 2,
-    "content_hash": "6d0b295b438154d1128cbcecbc130ecb375087ccb012174ff0131e713ff70038"
   },
   "how-to-use-the-techcrunch-news-app": {
     "chunks_est": 2,
