@@ -4,16 +4,22 @@ article_id: 18823504383891
 url: https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide
 section: "Getting Started"
 category: "Welcome to OptiSigns"
-updated_at: 2026-11-25T17:34:27Z
+updated_at: 2026-12-03T20:15:21Z
 ---
 
 # OptiSigns - Getting Started Guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/18823504383891-OptiSigns-Getting-Started-Guide
 
-### In this article, we'll walk you through everything you need to get your first screen up and running with OptiSigns.
+### In this article, we'll show you how to pair your first screen and put your content on it.
 
-New to OptiSigns, or need a refresher? This is your one-stop guide to getting your screens ready to go. In three steps, you'll set up your hardware, upload your content and push it to your screen.
+---
+
+## What You'll Need
+
+- **An OptiSigns account** - Sign in at [app.optisigns.com](https://app.optisigns.com/).
+- **A screen** - A TV or display with an OptiSigns player, such as an OptiStick, a supported smart TV or media player, or a Windows or Mac computer.
+- **Your content** - Images, videos or other files you want to show.
 
 ---
 
@@ -33,13 +39,13 @@ We recommend watching our short how-to video first, so you get to know the basic
 
 Once the OptiSigns app is installed, launch it. The app will ask if you want it to start automatically whenever the device starts up.
 
-Then, you'll see the pairing screen with a 6-character code:
+Then, you'll see the pairing screen with a 6-character code. You can also scan the QR code on the screen with your phone camera instead of typing the code.
 
-![OptiSigns player app showing a 6-character pairing code and app.optisigns.com](https://support.optisigns.com/hc/article_attachments/57470228356755)
+![OptiSigns pairing screen showing the three pairing steps, a 6-character code and a QR code](https://support.optisigns.com/hc/article_attachments/58223728027923)
 
 Go to the OptiSigns portal at [app.optisigns.com](https://app.optisigns.com/) and sign in. On the **Screens** page, click **Add Screen**.
 
-![Screens page with the Add Screen button highlighted](https://support.optisigns.com/hc/article_attachments/57470181132051)
+![Screens page toolbar with the Add Screen button highlighted](https://support.optisigns.com/hc/article_attachments/58223712614035)
 
 Type the code shown on your screen into **Pair code**, then click **Pair**.
 
@@ -59,11 +65,11 @@ Your screen will now show **Paired** instead of the code.
 
 Go to the [Files/Assets](https://app.optisigns.com/app/assetManagement) page and click **Upload Files**.
 
-![Files/Assets page with the Upload Files button highlighted](https://support.optisigns.com/hc/article_attachments/57470228361107)
+![Files/Assets page with the Upload Files button highlighted](https://support.optisigns.com/hc/article_attachments/58223728034323)
 
 Drag and drop your files, click **browse**, or import them from **My Device**, **Camera**, **Google Drive**, **Dropbox** or **OneDrive**. Then click **Upload**.
 
-![Upload Files dialog with drag and drop area and import sources](https://support.optisigns.com/hc/article_attachments/57470181137299)
+![Upload Files dialog with the drag and drop area and import sources](https://support.optisigns.com/hc/article_attachments/58223712618003)
 
 > **NOTE**
 >
@@ -90,6 +96,10 @@ Then click **Change** to pick your content.
 
 ![Edit Screen dialog with Content Type and the Change button highlighted](https://support.optisigns.com/hc/article_attachments/57470181142163)
 
+In the **Select Asset** window, click the file you want to show, then click **Select**. You can search for a file by name, or switch to **Engage** to pick Engage content.
+
+![Select Asset window with a search box and a grid of files to choose from](https://support.optisigns.com/hc/article_attachments/58223712619411)
+
 Finally, click **Save**. Your screen will refresh and display the content you've assigned to it. It's that easy!
 
 ---
@@ -106,14 +116,30 @@ Now that your screens are set up and ready to go, here are some guides to take t
 
 ---
 
+## Troubleshooting
+
+Here are a few of the more common issues our customers may face when getting started with OptiSigns, and how to solve them.
+
+#### The Pairing Code Isn't Accepted
+
+Check that you typed the code exactly as it appears on your screen. If the code on your screen is in lowercase letters, check **Use lowercase pairing code** in the **Add Screen** dialog, then click **Pair** again.
+
+#### The Save Button Is Greyed Out
+
+**Save** stays greyed out until you change something in the **Edit Screen** dialog. Pick a different **Content Type** or click **Change** to choose new content, and **Save** becomes available.
+
+---
+
+## Contact Support
+
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with getting your first screen up and running.
+
+---
+
 ## Related Articles
 
-- [OptiStick](https://support.optisigns.com/hc/en-us/articles/27267311796243?ref=related)
-- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813?ref=related)
-- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843?ref=related)
-- [Guide for Creating Content with OptiSigns](https://support.optisigns.com/hc/en-us/articles/29792081890323?ref=related)
-- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853?ref=related)
-
-### That’s all!
-
-OptiSigns is the leader in [digital signage software](https://www.optisigns.com/). If you have any additional questions, concerns or any feedback about OptiSigns, feel free to reach out to our support team at [support@optisigns.com](mailto:support@optisigns.com).
+- [OptiStick](https://support.optisigns.com/hc/en-us/articles/27267311796243)
+- [Set Up, Add, or Unpair a Screen](https://support.optisigns.com/hc/en-us/articles/360016374813)
+- [How to Create & Use Playlists](https://support.optisigns.com/hc/en-us/articles/28295104605843)
+- [Guide for Creating Content with OptiSigns](https://support.optisigns.com/hc/en-us/articles/29792081890323)
+- [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853)

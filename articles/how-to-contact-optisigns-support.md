@@ -4,7 +4,7 @@ article_id: 35626165056787
 url: https://support.optisigns.com/hc/en-us/articles/35626165056787-How-to-Contact-OptiSigns-Support
 section: "Getting Started"
 category: "Welcome to OptiSigns"
-updated_at: 2026-12-02T20:43:43Z
+updated_at: 2026-12-03T05:34:42Z
 ---
 
 # How to Contact OptiSigns Support
@@ -15,12 +15,6 @@ Article URL: https://support.optisigns.com/hc/en-us/articles/35626165056787-How-
 
 **Email Support Hours:** 7AM - 7PM US CDT
 
-**Phone Support:** +1 (832) 410-8132
-
-**WhatsApp Support:** +1 (832) 241-9226
-
-**Phone Support Hours:** 9AM - 5PM US CDT
-
 Having trouble with your screens? Try these common [troubleshooting steps](https://links.optisigns.com/pQ4C).
 
 Outside support hours? Submit a [New Ticket Request](https://links.optisigns.com/new-ticket).
@@ -29,13 +23,13 @@ Our Support team is primarily based in **Houston, TX.**
 
 Support options are based on your [product plan](https://www.optisigns.com/pricing).
 
-|  | **Email** | **Phone** | **Zoom** | **Dedicated Account Manager** |
-| --- | --- | --- | --- | --- |
-| **Free** |  |  |  |  |
-| **Standard** | ✔ |  |  |  |
-| **Pro Plus** | ✔ | ✔ | ✔ |  |
-| **Engage** | ✔ | ✔ | ✔ |  |
-| **Enterprise** | ✔ | ✔ | ✔ | ✔ |
+|  | **Email** | **Zoom** | **Dedicated Account Manager** |
+| --- | --- | --- | --- |
+| **Free** |  |  |  |
+| **Standard** | ✔ |  |  |
+| **Pro Plus** | ✔ | ✔ |  |
+| **Engage** | ✔ | ✔ |  |
+| **Enterprise** | ✔ | ✔ | ✔ |
 
 ---
 

@@ -20,8 +20,8 @@
     "content_hash": "72a87c58624bdf3520bfce250ca99cb2b0acf4289d9a0d9fcac7c249fde72220"
   },
   "creating-and-using-schedules-with-optisigns": {
-    "chunks_est": 4,
-    "content_hash": "adc0cb5608ee2c8212804e78d5b911adec89838c16195650f69e0be8aa208028"
+    "chunks_est": 6,
+    "content_hash": "0b8e2b39134bd08631b195d078a9acc8501cbacfae085bc7d9b40b06b9598920"
   },
   "does-optisigns-offer-non-profit-education-discount": {
     "chunks_est": 1,
@@ -31,13 +31,9 @@
     "chunks_est": 5,
     "content_hash": "4a60333683813876d7053ad08bd08506d5280a449aa3cb6853ea2f1c89abd97d"
   },
-  "how-to-best-use-canva-with-optisigns": {
-    "chunks_est": 4,
-    "content_hash": "3e90fb281d5aea5766250d723b4f699c1e59a2af5359647c58a514764439ca63"
-  },
   "how-to-contact-optisigns-support": {
     "chunks_est": 1,
-    "content_hash": "6f9c7cf2f5f01d41bd377e025d0c02540c4b2f19e49b689d2eda4aa7b2669a1f"
+    "content_hash": "4892da0c9cc4e061f3cd486d11e6f9a7bff20aaf936116029965408ac33b2d49"
   },
   "how-to-create-and-use-qr-code-call-to-action-app": {
     "chunks_est": 2,
@@ -60,8 +56,8 @@
     "content_hash": "795b6a68ece8bf7e3ba9edc32beb16663bd510c114170ab48994c02437c13ff0"
   },
   "how-to-create-use-playlists": {
-    "chunks_est": 5,
-    "content_hash": "50305a87412731c5780035ff8ef1e7fef403667482bda6367ac20b871a716a7f"
+    "chunks_est": 6,
+    "content_hash": "657a99d4bbce0b2873dc92ae401b420c939ea0b2ba73c65e283dab8e1ee9cd1b"
   },
   "how-to-display-a-smartsheet-report-on-optisigns": {
     "chunks_est": 2,
@@ -183,6 +179,10 @@
     "chunks_est": 3,
     "content_hash": "5f966712ed32c682166846c479cafad3503f8cb70e599f7dac0761d9b1d65270"
   },
+  "how-to-use-streaming-app-with-optisigns": {
+    "chunks_est": 1,
+    "content_hash": "6e7988acaa8add403849ea6f9a5cc18dc30ee2508602c5ba2d1c1dceb723106a"
+  },
   "how-to-use-the-25live-app": {
     "chunks_est": 6,
     "content_hash": "a2023a75f1da2e59e56754e2922d71885c785c29777bc4567d37826922e098ab"
@@ -190,10 +190,6 @@
   "how-to-use-the-advanced-website-app": {
     "chunks_est": 5,
     "content_hash": "523a2b03af2d5995efb6c385fdecf41443fc84f4a8fce60a2518f5b506d7904b"
-  },
-  "how-to-use-the-asana-app": {
-    "chunks_est": 2,
-    "content_hash": "28f238873d942ac19145d4a7ecad917a43f0e1ea8c922152c5daef6b9bf628db"
   },
   "how-to-use-the-cap-alert-app": {
     "chunks_est": 6,
@@ -327,6 +323,10 @@
     "chunks_est": 2,
     "content_hash": "3893ee147e2859a5dd4d116bd657c89efe5339c4c83ef27d2619d1c5cf970263"
   },
+  "how-to-use-the-web-scripting-app": {
+    "chunks_est": 5,
+    "content_hash": "a150a9c070612426e639d738a023f8fda15f6c0d11ce29dfc622026613ded551"
+  },
   "how-to-use-the-website-app-and-display-urls-on-optisigns": {
     "chunks_est": 2,
     "content_hash": "851965099ac842f6201cc03e8c6a4c4968aade37b756ba75690b873283039fc1"
@@ -346,10 +346,6 @@
   "how-to-use-youtube-live-schedule-with-optisigns": {
     "chunks_est": 3,
     "content_hash": "b62ee35aa6b1e4d78eae79c43f546f7f991f3d85dec27f2b7463334b9149bebe"
-  },
-  "how-to-use-youtube-live-with-optisigns": {
-    "chunks_est": 1,
-    "content_hash": "227f3662416d9d3b44407a4e33bbf883ccd4624f85edd8c43257dc6ec667de97"
   },
   "how-to-use-youtube-with-optisigns": {
     "chunks_est": 4,
@@ -372,8 +368,8 @@
     "content_hash": "fa48c30ce221ca816e140b04082022f39daf06d11f610a31b7b66731e8fdcf0d"
   },
   "optisigns-getting-started-guide": {
-    "chunks_est": 2,
-    "content_hash": "c7645109f5e268cd633b9bfd532af896874c56d277a8407823ac9ee09c876a95"
+    "chunks_est": 3,
+    "content_hash": "37a9e2e5aa60c9ca2473ac40c530d7203835aaeed5c458355a62663507fa84c4"
   },
   "optisigns-meeting-viewer-for-zoom": {
     "chunks_est": 7,
@@ -394,6 +390,10 @@
   "what-types-of-files-are-supported": {
     "chunks_est": 1,
     "content_hash": "0668fc08b1ba799d40b5c5e99bac4a70b459425dabb4d54bb2779a21f4028e8b"
+  },
+  "whitelist-optisigns-ip-addresses-ports": {
+    "chunks_est": 3,
+    "content_hash": "aeab4ff3b5e6955ef8077f663b0457bb34f19319223455d8c384fc28a5f250bd"
   },
   "windows": {
     "chunks_est": 2,
