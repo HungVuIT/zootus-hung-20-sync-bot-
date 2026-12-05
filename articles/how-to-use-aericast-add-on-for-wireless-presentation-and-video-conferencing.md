@@ -4,7 +4,7 @@ article_id: 14502723487379
 url: https://support.optisigns.com/hc/en-us/articles/14502723487379-How-to-use-AeriCast-Add-on-for-Wireless-Presentation-and-Video-Conferencing
 section: "Wireless Presentation & Conferences"
 category: "Wireless Presentation & Conferences"
-updated_at: 2026-11-25T18:02:10Z
+updated_at: 2026-12-04T20:39:26Z
 ---
 
 # How to use AeriCast Add-on for Wireless Presentation and Video Conferencing
@@ -19,7 +19,7 @@ It's done in three easy steps:
 
 1. Create AeriCast Wireless Presentation app in your "Files/Assets"
 2. Assign it to your screen
-3. Wirelessly mirror your screen from a [laptop](https://support.optisigns.com/hc/en-us/articles/14502378549907) or [iOS/Android phone, tablet](https://support.optisigns.com/hc/en-us/articles/14557706459283), or begin [AeriCast Add-on wireless conferencing](https://support.optisigns.com/hc/en-us/articles/23030445716883/)
+3. Wirelessly mirror your screen from a [laptop](https://support.optisigns.com/hc/en-us/articles/14502378549907) or [iOS/Android phone, tablet](https://support.optisigns.com/hc/en-us/articles/14502378549907-Present-or-Share-Your-Screen-with-OptiSigns-and-the-AeriCast-Add-on), or begin [AeriCast Add-on wireless conferencing](https://support.optisigns.com/hc/en-us/articles/23030445716883/)
 
 **Note:**
 All customers can use AeriCast add-on with a 14-day free trial.
@@ -88,7 +88,7 @@ You can assign the AeriCast Wireless Presentation app directly to a screen by go
 ### 3. How to present your screen or start AeriCast Add-on
 
 - If you want to know how to present your laptop, click [here](https://support.optisigns.com/hc/en-us/articles/14502378549907).
-- If you want to know how to present your phone or tablet, click [here](https://support.optisigns.com/hc/en-us/articles/14557706459283).
+- If you want to know how to present your phone or tablet, click [here](https://support.optisigns.com/hc/en-us/articles/14502378549907-Present-or-Share-Your-Screen-with-OptiSigns-and-the-AeriCast-Add-on).
 
 ### That's it!
 

@@ -4,7 +4,7 @@ article_id: 360052827713
 url: https://support.optisigns.com/hc/en-us/articles/360052827713-How-to-Use-the-Flash-Message-App
 section: "Emergency Alert Apps"
 category: "Apps & Integrations"
-updated_at: 2026-11-25T18:07:08Z
+updated_at: 2026-12-04T20:40:06Z
 ---
 
 # How to Use the Flash Message App
@@ -47,7 +47,7 @@ Set up your Flash Message:
 ![Flash Message setup form: settings on the left, live Preview pane on the right](https://support.optisigns.com/hc/article_attachments/55289118664083)
 
 - **Name**: Name of your Flash Message App, this is the name in your asset list and will **not** be displayed on your screens.
-- **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/360051746974).
+- **Target:** Select the screens you want to target, or screens that has certain tags. Learn more about screens tagging [here](https://support.optisigns.com/hc/en-us/articles/38062664690195-Tagging-in-OptiSigns).
 
   ![Target dropdown open, showing the Screens and Tags options](https://support.optisigns.com/hc/article_attachments/55289118664979)
 - **Screens/Tags:** Select the tags or screens you want to target when message is activated.

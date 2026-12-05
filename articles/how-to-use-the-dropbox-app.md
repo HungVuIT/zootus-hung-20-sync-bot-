@@ -4,7 +4,7 @@ article_id: 360050665413
 url: https://support.optisigns.com/hc/en-us/articles/360050665413-How-to-Use-the-Dropbox-App
 section: "Microsoft Apps"
 category: "Apps & Integrations"
-updated_at: 2026-11-30T20:39:35Z
+updated_at: 2026-12-04T20:40:03Z
 ---
 
 # How to Use the Dropbox App
@@ -162,7 +162,7 @@ To switch an existing Dropbox app to another account, open the app and click its
 The Dropbox app syncs these file types, as long as their type is turned on under **File types**:
 
 - **Images** - Including **JPG**, **PNG**, **GIF**, **BMP**, **SVG**, **TIFF** and **WEBP**
-- **Videos** - Including **MP4**, **MOV**, **M4V**, **MKV**, **WEBM** and **AVI**. **WMV** isn't supported. For the best compatibility, we recommend MP4 videos encoded in **H.264**. If a video won't play, see [How to re-encode video files](https://support.optisigns.com/hc/en-us/articles/360042143753).
+- **Videos** - Including **MP4**, **MOV**, **M4V**, **MKV**, **WEBM** and **AVI**. **WMV** isn't supported. For the best compatibility, we recommend MP4 videos encoded in **H.264**. If a video won't play, see [How to re-encode video files](https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos).
 - **Documents** - **PDF**, **PowerPoint** (PPT, PPTX), **Word** (DOC, DOCX, ODT) and **Excel** (XLS, XLSX, ODS)
 
 Some limits to keep in mind:

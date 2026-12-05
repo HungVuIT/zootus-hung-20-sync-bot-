@@ -4,7 +4,7 @@ article_id: 360050665253
 url: https://support.optisigns.com/hc/en-us/articles/360050665253-How-to-Use-the-OneDrive-App
 section: "Microsoft Apps"
 category: "Apps & Integrations"
-updated_at: 2026-11-30T20:52:59Z
+updated_at: 2026-12-04T20:40:01Z
 ---
 
 # How to Use the OneDrive App
@@ -173,7 +173,7 @@ Your OneDrive app can also play in a Playlist or Schedule, or as one zone of a [
 The OneDrive app syncs these files from your folder, as long as their type is on under **File types**:
 
 - **Images** - JPG, PNG, GIF, BMP and WebP files.
-- **Videos** - MP4, MOV, M4V, WebM, AVI, MKV and WMV files. For the best compatibility, we recommend MP4 videos encoded in H.264. If a video won't play, see [How to re-encode video files](https://support.optisigns.com/hc/en-us/articles/360042143753).
+- **Videos** - MP4, MOV, M4V, WebM, AVI, MKV and WMV files. For the best compatibility, we recommend MP4 videos encoded in H.264. If a video won't play, see [How to re-encode video files](https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos).
 - **PDF** - PDF files.
 - **PowerPoint** - PPT and PPTX files.
 - **Word** - DOC, DOCX and ODT files.

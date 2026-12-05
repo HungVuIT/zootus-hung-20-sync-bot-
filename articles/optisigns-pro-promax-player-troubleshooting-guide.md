@@ -4,7 +4,7 @@ article_id: 40736654972563
 url: https://support.optisigns.com/hc/en-us/articles/40736654972563-OptiSigns-Pro-ProMax-Player-Troubleshooting-Guide
 section: "OptiSigns Players"
 category: "Troubleshooting"
-updated_at: 2026-11-25T17:47:14Z
+updated_at: 2026-12-04T20:40:14Z
 ---
 
 # OptiSigns Pro/ProMax Player Troubleshooting Guide
@@ -147,7 +147,7 @@ There are two ways to use the **Device Log** feature:
 
 ![device log export confirmation](https://support.optisigns.com/hc/article_attachments/40736654921235)
 
-2. By using the ***collectDeviceLog*** [**Remote Command**](https://support.optisigns.com/hc/en-us/articles/4408658251027-How-to-use-Remote-Command-Execution-Windows-Linux) from the OptiSigns portal. This will provide a download link that you can use to obtain the log:
+2. By using the ***collectDeviceLog*** [**Remote Command**](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices) from the OptiSigns portal. This will provide a download link that you can use to obtain the log:
 
 ![execute remote command device log](https://support.optisigns.com/hc/article_attachments/40736684875283)
 

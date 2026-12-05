@@ -7,9 +7,21 @@
     "chunks_est": 2,
     "content_hash": "e77a7829652ef04e1f427cbc6e7a8c64afe874c0a2cf57add354bb330852c8b8"
   },
+  "advanced-proof-of-play-or-playback-report": {
+    "chunks_est": 3,
+    "content_hash": "c88304286df3d7729b5722fe9518c1a07874a1bc2012b9be336ce1523a54d2d6"
+  },
+  "ai-camera-app-quick-start": {
+    "chunks_est": 3,
+    "content_hash": "36a6dc180c55403e6536a3a503f94fc2f1b857c5111c337fb12f9f231d2c90b7"
+  },
   "amazon-fire-stick-and-security-considerations": {
     "chunks_est": 3,
     "content_hash": "4991e0927ff8da3cabdd17d4ec97209f0b96420cfe8d8e419abe6bf18f0ac0bc"
+  },
+  "amazon-tv-firestick-troubleshooting-guide": {
+    "chunks_est": 2,
+    "content_hash": "01877194016ae607923f84d455e577e2148d1551dc58e497124e0db378220e15"
   },
   "billing-details-failed-payments-receipts": {
     "chunks_est": 6,
@@ -29,11 +41,15 @@
   },
   "edit-screen-what-does-each-option-do": {
     "chunks_est": 5,
-    "content_hash": "4a60333683813876d7053ad08bd08506d5280a449aa3cb6853ea2f1c89abd97d"
+    "content_hash": "9c814961ee4509c7f57de6b6f5d289e91a52578f22bb85e4565759ca4775f7f2"
   },
   "how-to-contact-optisigns-support": {
     "chunks_est": 1,
     "content_hash": "4892da0c9cc4e061f3cd486d11e6f9a7bff20aaf936116029965408ac33b2d49"
+  },
+  "how-to-control-and-schedule-playlist-items": {
+    "chunks_est": 2,
+    "content_hash": "0c44885bdc410f4b67e05bf9e839c2e507ab9906c5579a989e8753ff0d4521c7"
   },
   "how-to-create-and-use-qr-code-call-to-action-app": {
     "chunks_est": 2,
@@ -41,15 +57,11 @@
   },
   "how-to-create-and-use-the-split-screen-app": {
     "chunks_est": 4,
-    "content_hash": "df3f67020526f22fd1137032e84a2f649519323b2c8bc4b4658c8f6d74b4f88d"
+    "content_hash": "825f0dae6c41d8946c0cd2914df5f351be91e5309fe177fb1a8ed5844dcaa1b6"
   },
   "how-to-create-and-use-the-yelp-app": {
     "chunks_est": 2,
     "content_hash": "177819e5f6869612f72ebbeb2630c5e5898e280f7ad075f10bc405650a8fb32f"
-  },
-  "how-to-create-and-use-virtual-screen-app": {
-    "chunks_est": 1,
-    "content_hash": "081620a2888a6282518d8f2b96058b8405304e5a9018dde5d96d71fbaafd3161"
   },
   "how-to-create-custom-news-feeds-with-optisync": {
     "chunks_est": 7,
@@ -62,6 +74,10 @@
   "how-to-display-a-smartsheet-report-on-optisigns": {
     "chunks_est": 2,
     "content_hash": "ddbb6f8e46444c4473e2fd4d5e6a2ba983f5ebf4fa4f1f297179d67a669d167d"
+  },
+  "how-to-display-content-from-websites-that-require-a-login": {
+    "chunks_est": 4,
+    "content_hash": "b5e83d41a6fd1379366079e868e8dce44632f7140a4fbb3e37fabd55d5cdd617"
   },
   "how-to-display-datadog-dashboards-on-optisigns": {
     "chunks_est": 5,
@@ -79,9 +95,17 @@
     "chunks_est": 3,
     "content_hash": "36d6eabe3638ed056ac8cd6319567953979eb41234779cab97593fd8a74e6742"
   },
+  "how-to-get-the-most-out-of-your-digital-signs": {
+    "chunks_est": 1,
+    "content_hash": "b476b9545cefff52827fdc5b52ece1d52de4bfe16802c42717b2f948e7a950fb"
+  },
+  "how-to-integrate-api-and-publish-api-data-via-optisync": {
+    "chunks_est": 8,
+    "content_hash": "a2af3306885ceb6dfbf21f35f63714a9829f8a02984b246870f499640612d8e1"
+  },
   "how-to-perform-mass-provisioning-with-optisigns": {
     "chunks_est": 4,
-    "content_hash": "157def1eb0c5b50fde7e8bd0831a4c2985d13450de3fb49494cdd3d2783e3ae7"
+    "content_hash": "ce9a831f92604512c5013118cbb17df87200f62238fdeb499ddd08bd39e054d6"
   },
   "how-to-play-licensed-background-music-on-digital-signs-with-optisound": {
     "chunks_est": 4,
@@ -107,9 +131,17 @@
     "chunks_est": 4,
     "content_hash": "701fede541ecfe293b585f27c92614aad894596cb625884098ff7ce278da34b2"
   },
+  "how-to-setup-aericast-meet-wireless-video-conferencing": {
+    "chunks_est": 3,
+    "content_hash": "7743551427e52aa036038a10a365a1c2f7f3d5ad5bc8c769d8e0b1e04108f604"
+  },
   "how-to-use-aericast-add-on-for-wireless-presentation-and-video-conferencing": {
     "chunks_est": 3,
-    "content_hash": "003f95b70de0be430b6a0c6a2f143db5cf8da9137aafbf5ceaaf7adeae9f15dc"
+    "content_hash": "f7f5f6bfe117501adee9c9fc3d4746821e2729b061206070f934d5cc57dd8ebf"
+  },
+  "how-to-use-content-tags-in-the-playlist": {
+    "chunks_est": 4,
+    "content_hash": "b9c894d3bf51c5b3e98a3b69bfa350dc2f3c37595624d9e6d1226e6d3c1a316b"
   },
   "how-to-use-embed-app": {
     "chunks_est": 1,
@@ -119,10 +151,6 @@
     "chunks_est": 2,
     "content_hash": "157b768df1ac156bb51aab74e84d35df48b876515fbee82409f5f4e32424b918"
   },
-  "how-to-use-facebook-recommendations-app": {
-    "chunks_est": 2,
-    "content_hash": "3ed75f1b63ebcf8b13fc874349e1c861f1bb1e148caf8adc5dddb51622b81243"
-  },
   "how-to-use-facebook-video-app": {
     "chunks_est": 1,
     "content_hash": "a226a4c3b1336eb91656c6963cf45c3ce1b1a1be56349265d1ab233f0cf88b95"
@@ -130,14 +158,6 @@
   "how-to-use-google-calendar-with-optisigns": {
     "chunks_est": 3,
     "content_hash": "29d7ce810f88cd7b035b251dd4012790abfa64f922ea3bca0b665ec1602ef0c2"
-  },
-  "how-to-use-google-docs-with-optisigns": {
-    "chunks_est": 2,
-    "content_hash": "0fb9e00f3d121f380bb281917c15c05ef6da375865761bcb0d406c0a47585ca5"
-  },
-  "how-to-use-google-sheets-with-optisigns": {
-    "chunks_est": 7,
-    "content_hash": "6d36e9f91cf79e846a24cb75e6bc4bfd8fdceddd9d48ba84383cf370a184b817"
   },
   "how-to-use-google-traffic-app": {
     "chunks_est": 2,
@@ -147,17 +167,9 @@
     "chunks_est": 2,
     "content_hash": "e23e3fbe4444c0d11fee821330760aca45751a4836cd0ff05b2bfd2bd27b76cc"
   },
-  "how-to-use-hdmi-other-video-input-sources-in-with-optisigns": {
-    "chunks_est": 2,
-    "content_hash": "1680fe5cee4cd3d1e608e35f71500cdc84c113fc17c66be8d3fd2a1eaae6b234"
-  },
   "how-to-use-instagram-counter-app": {
     "chunks_est": 2,
     "content_hash": "ffa708fef45edb0938dc8cd0b5d98e650d832c1ecafcfe3ec6b34cc2664044a3"
-  },
-  "how-to-use-kiosk-lite-formerly-known-as-interactive-kiosk-app": {
-    "chunks_est": 3,
-    "content_hash": "205afbd36660471b5319e991f24e570d0bf834c857296cef4396c471ad8b3164"
   },
   "how-to-use-market-index-app": {
     "chunks_est": 1,
@@ -178,6 +190,10 @@
   "how-to-use-rss-feeds-with-optisigns": {
     "chunks_est": 3,
     "content_hash": "5f966712ed32c682166846c479cafad3503f8cb70e599f7dac0761d9b1d65270"
+  },
+  "how-to-use-secured-dashboard-app": {
+    "chunks_est": 2,
+    "content_hash": "8ba7a71105dd35079b6b68ec69a5859d7f3dca215014ae39bd642c66a3a0fe8d"
   },
   "how-to-use-streaming-app-with-optisigns": {
     "chunks_est": 1,
@@ -215,21 +231,13 @@
     "chunks_est": 1,
     "content_hash": "4f34939b81aaf3da2bd7cdf6a47986e734e95e174a2405f1c1d50c8b79efb776"
   },
-  "how-to-use-the-data-studio-app": {
-    "chunks_est": 2,
-    "content_hash": "16586d6a1264f6efb7f90acc419d178002e2d1685f6e74c7385ea05b1d2dd6ed"
-  },
   "how-to-use-the-dropbox-app": {
     "chunks_est": 6,
-    "content_hash": "9566658679c0c811ae910a850d6aa4386a0fad60f2f9cf2baedce3267125ae65"
+    "content_hash": "0c2505674cd5355ee03d6af09b817d5a1674d68e5a8f83f4249e9eb4630a211e"
   },
   "how-to-use-the-emergency-feed-app": {
     "chunks_est": 3,
     "content_hash": "c872b39bf836c25e63372880f4283659847aa46db92096fd1fb58b06615a1d64"
-  },
-  "how-to-use-the-emergency-message-alert-app": {
-    "chunks_est": 4,
-    "content_hash": "174dafa3f9b27845c40f119949bd5d5957908d2f240e869ab9ba69528fc6823a"
   },
   "how-to-use-the-espn-news-app": {
     "chunks_est": 2,
@@ -245,7 +253,7 @@
   },
   "how-to-use-the-flash-message-app": {
     "chunks_est": 4,
-    "content_hash": "c52c20973ca76384b0aa9df297b158a39e37b38898540e2df6bdf1161889bbc0"
+    "content_hash": "7406bd7f5f6945d9614112f2836366e02b4b638818c19238e1c9a2547e02f7f4"
   },
   "how-to-use-the-follow-us-app": {
     "chunks_est": 2,
@@ -263,13 +271,9 @@
     "chunks_est": 2,
     "content_hash": "29a43fec5a0c90e924b156920aeb119b73ffb294e4290236d2798a3c81d67202"
   },
-  "how-to-use-the-instagram-business-app": {
-    "chunks_est": 4,
-    "content_hash": "beb0a02ee750751c86febeb87ad645704c17189523becc8c92359e177967d60e"
-  },
   "how-to-use-the-live-tv-with-ads-app": {
     "chunks_est": 2,
-    "content_hash": "3d6db38823b4ccab98b785730da6d3ef4212790337f7c84dad3a2f4a48aa6b60"
+    "content_hash": "b5891eba04b4f15857df1b8f59553428428a4cac406e6c2bf18b9d66c0d1929b"
   },
   "how-to-use-the-local-folder-app-in-optisigns": {
     "chunks_est": 4,
@@ -285,7 +289,7 @@
   },
   "how-to-use-the-onedrive-app": {
     "chunks_est": 6,
-    "content_hash": "90fdc26f53b24448cba8fddf9a7dc9aedf3f1464a17629c58f6ee6931af090f2"
+    "content_hash": "4f6dbf0d9349133ed10650a43b9994492dce8b60916fd0e3af0b22ce7f260886"
   },
   "how-to-use-the-simple-calendar-app": {
     "chunks_est": 2,
@@ -302,10 +306,6 @@
   "how-to-use-the-techcrunch-news-app": {
     "chunks_est": 2,
     "content_hash": "f0c4b18d399b72439a90542a72a0af63e91be023ddfb05c24bc3dcf84de7dca7"
-  },
-  "how-to-use-the-trello-app": {
-    "chunks_est": 3,
-    "content_hash": "82cf03041f9c216496de232ac6fc98a4491685df5f8bb6363a50bafe63dcec36"
   },
   "how-to-use-the-twitch-app": {
     "chunks_est": 2,
@@ -331,25 +331,9 @@
     "chunks_est": 2,
     "content_hash": "851965099ac842f6201cc03e8c6a4c4968aade37b756ba75690b873283039fc1"
   },
-  "how-to-use-the-zendesk-app": {
-    "chunks_est": 2,
-    "content_hash": "22143354f76addf385c04d7c01db14feab0f3d3c13d5b2e2f068baab8b98774a"
-  },
   "how-to-use-world-clock-app": {
     "chunks_est": 1,
     "content_hash": "7686f976ab12f842711f95c19a23eacc312f4d1468b2982607630c0a65a9ef65"
-  },
-  "how-to-use-youtube-channel-with-optisigns": {
-    "chunks_est": 2,
-    "content_hash": "e12de8c82755f932fa271248d3a45d9b03135b6c6aaedec6fc0c6985af2ce458"
-  },
-  "how-to-use-youtube-live-schedule-with-optisigns": {
-    "chunks_est": 3,
-    "content_hash": "b62ee35aa6b1e4d78eae79c43f546f7f991f3d85dec27f2b7463334b9149bebe"
-  },
-  "how-to-use-youtube-with-optisigns": {
-    "chunks_est": 4,
-    "content_hash": "b2deec9eccc9f0e83aa9e42c5a91a34acfd5c354c6f487667244ee8812236e1f"
   },
   "install-optisigns-as-channel-or-app-on-roku": {
     "chunks_est": 3,
@@ -377,23 +361,39 @@
   },
   "optisigns-pro-promax-player-troubleshooting-guide": {
     "chunks_est": 5,
-    "content_hash": "b0d0881c10659f3bc6bdd0b3bb6f5ab43b56eb2a2867125c5fcfd77146186c83"
+    "content_hash": "3543d78a078de68840f80679db9beb021060108003a30f5b2a5a13930eed23dd"
+  },
+  "optistick-troubleshooting-guide": {
+    "chunks_est": 7,
+    "content_hash": "cad3ee6c054edcbe5073d7a8c9dfb96f62fdda81eabcda80adcb2a30fce8dd40"
   },
   "saml-integration-strategies-best-practices": {
     "chunks_est": 3,
     "content_hash": "c9234ec87f00152c1d27e37da50743e6fe845dd66db0cea0904ea59c21ee4a08"
   },
+  "tagging-in-optisigns": {
+    "chunks_est": 5,
+    "content_hash": "929425f7d02e400092b46f14f005326ced775c973b3658e305a8f8eaee8c8d0e"
+  },
+  "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script": {
+    "chunks_est": 1,
+    "content_hash": "cf734a449d8a5d6bcd48d75b078aa77aa771e0eed25f1d9e88ca7d42221cd4c0"
+  },
   "what-hardware-and-devices-are-supported": {
     "chunks_est": 1,
-    "content_hash": "8df8142d94f4172b42f375020eca140d447901d076ec6b7e1a291143fff3ea72"
+    "content_hash": "423ad3be61eeb13970be98d1b268bf17cc8b7e1e07db815ce5c4a9ac0800b208"
   },
   "what-types-of-files-are-supported": {
     "chunks_est": 1,
-    "content_hash": "0668fc08b1ba799d40b5c5e99bac4a70b459425dabb4d54bb2779a21f4028e8b"
+    "content_hash": "959d6ad788de099515c1310e03312a0bbb4681ad6cc280caddd322b0a127f041"
   },
   "whitelist-optisigns-ip-addresses-ports": {
     "chunks_est": 3,
     "content_hash": "aeab4ff3b5e6955ef8077f663b0457bb34f19319223455d8c384fc28a5f250bd"
+  },
+  "widgets-in-designer": {
+    "chunks_est": 9,
+    "content_hash": "9696732073e94c11b6748217bb0b620088d870aeedfc983bce79c42311a748f7"
   },
   "windows": {
     "chunks_est": 2,

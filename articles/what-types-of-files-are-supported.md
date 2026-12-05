@@ -4,7 +4,7 @@ article_id: 360016342373
 url: https://support.optisigns.com/hc/en-us/articles/360016342373-What-types-of-files-are-supported
 section: "Files"
 category: "Create & Manage Contents"
-updated_at: 2026-11-25T17:57:53Z
+updated_at: 2026-12-04T20:39:49Z
 ---
 
 # What types of files are supported?
@@ -34,7 +34,7 @@ OptiSigns supports a wide range of files for playback. Follow **[this guide](htt
 >
 > Additional video codecs may be supported depending on your hardware used. However, for ease of use, we recommend videos be encoded in H264 in MP4 format. See our article on re-encoding for instructions:
 >
-> - [How to Re-Encode Video Files for Better Compatibility on Devices](https://support.optisigns.com/hc/en-us/articles/360042143753-How-to-re-encode-video-files-for-better-compatibility-on-your-devices)
+> - [How to Re-Encode Video Files for Better Compatibility on Devices](https://support.optisigns.com/hc/en-us/articles/360038992973-Video-Codec-or-Video-Playback-Issues-and-How-to-Re-encode-Videos)
 
 **Document:**
 

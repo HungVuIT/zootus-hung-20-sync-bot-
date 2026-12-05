@@ -4,7 +4,7 @@ article_id: 360048914673
 url: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do
 section: "OptiSigns Player Software"
 category: "Troubleshooting"
-updated_at: 2026-11-25T17:56:32Z
+updated_at: 2026-12-04T20:39:58Z
 ---
 
 # Edit Screen: What does each option do?
@@ -162,7 +162,7 @@ This window provides information about your system in the form of Python lists a
 
 ![](https://support.optisigns.com/hc/article_attachments/50178099601043)
 
-Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/4408658251027)
+Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices)
 
 ---
 

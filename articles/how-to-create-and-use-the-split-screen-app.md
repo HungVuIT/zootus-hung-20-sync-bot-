@@ -4,7 +4,7 @@ article_id: 360026559573
 url: https://support.optisigns.com/hc/en-us/articles/360026559573-How-to-Create-and-Use-the-Split-Screen-App
 section: "SplitScreen - Multi Zones"
 category: "Create & Manage Contents"
-updated_at: 2026-11-25T17:57:39Z
+updated_at: 2026-12-04T20:39:54Z
 ---
 
 # How to Create and Use the Split Screen App
@@ -117,7 +117,7 @@ You can get an idea of what these settings will look like with this image:
 
 ![](https://support.optisigns.com/hc/article_attachments/37700048889875)
 
-For more information on image ratios, see our article on [**Stretch, Zoom, and Fit**](https://support.optisigns.com/hc/en-us/articles/360026610194-Stretch-your-images-document-Stretch-vs-Fit-vs-Zoom-your-content).
+For more information on image ratios, see our article on [**Stretch, Zoom, and Fit**](https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do).
 
 Please note that these ratios apply to any app, not just images and videos.
 
