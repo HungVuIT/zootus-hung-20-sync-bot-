@@ -4,7 +4,7 @@ article_id: 13097501958291
 url: https://support.optisigns.com/hc/en-us/articles/13097501958291-OptiSigns-IoT-Sensor-Add-on-Quick-Start
 section: "Sensors & IoT"
 category: "Engage & Kiosk"
-updated_at: 2026-12-07T18:56:48Z
+updated_at: 2026-12-09T16:26:31Z
 ---
 
 # OptiSigns IoT Sensor Add-on - Quick Start
@@ -33,8 +33,8 @@ This video shows the same setup for a lift-and-learn display with a Nexmosphere 
 
 - An OptiSigns **Engage** plan or higher. See [OptiSigns Pricing](https://www.optisigns.com/pricing).
 - Admin rights on the account, to set up External Communications.
-- A player with a USB port that runs on Windows, Linux, macOS, BrightSign or an OptiSigns Android Stick.
-- An IoT sensor or controller that communicates over a serial connection, for example an Arduino board or a Nexmosphere controller, and its documentation.
+- A player with a USB port that runs on Windows, Linux, macOS, BrightSign, an OptiSigns Android Stick, or an Android device running the OptiSigns Android app installed from our website (not Google Play or Fire TV). See [How to Install OptiSigns as an APK File on Android Devices](https://support.optisigns.com/hc/en-us/articles/1500011891542). On non-OptiSigns Android devices, you'll need to approve a USB permission prompt on the screen.
+- An IoT sensor or controller that communicates over a serial connection, for example an Arduino board or a Nexmosphere controller, and its documentation. On Android, the sensor must connect over USB through a common USB serial chip: FTDI, Prolific PL2303, Silicon Labs CP210x, CH340/CH341, or a USB CDC device such as an Arduino.
 
 ---
 
@@ -69,10 +69,10 @@ Most sensors only need these three fields:
 - **Windows** - Usually "COM" and a number, such as "COM3".
 - **Linux** - Usually something like "/dev/ttyUSB0" or "/dev/ttyACM0".
 - **BrightSign** - Usually "1" or "2".
-- **OptiSigns Android Stick** - Usually "USB0".
+- **Android** (an OptiSigns Android Stick or another Android device) - Usually "USB0". The Android app uses the first USB serial adapter it finds. If that adapter has more than one port, enter the port's number instead: "0" for the first, "1" for the second, and so on.
 - **Baud rate** - The speed the sensor communicates at, from its documentation. The default is 9600, which is what the Arduino board in our example uses. Nexmosphere controllers always use 115200.
 
-Leave **Data bits**, **Stop bits**, **Parity**, **Flow Controls**, **Receive Line Ending (EOL)** and **Receive Encoding** at their defaults unless your sensor's documentation says otherwise. Click **Save**.
+Leave **Data bits**, **Stop bits**, **Parity**, **Flow Controls**, **Receive Line Ending (EOL)** and **Receive Encoding** at their defaults unless your sensor's documentation says otherwise. On Android, **Flow Controls** has no effect. Click **Save**.
 
 To find the COM port, open the OptiSigns side menu on the player, select **Trigger Event Viewer** and click **Show** next to **Available Serial Ports**. The viewer lists the port the sensor is on.
 
@@ -150,7 +150,13 @@ More settings appear:
 - **COM Connection** - The serial connection you created in the first part.
 - **COM Command Template** - A set of commands to send to other devices. Leave it empty if you only read from the sensor.
 
+> **NOTE**
+>
+> If **Sensor Add-on** isn't listed, this screen's player doesn't support it. On Android, that usually means the screen runs the Google Play or Fire TV version of the OptiSigns app. See [Troubleshooting](#Troubleshooting).
+
 Click **Save**. Now connect the sensor to the player and you are ready to go. In our example, the screen shows the temperature in real time and switches to the overheat alert when it goes above 30°C.
+
+On an Android device that isn't an OptiSigns Android Stick, the first time the player connects to the sensor, Android asks whether to allow the OptiSigns app to access the USB device. Select **OK** with the remote, mouse or touchscreen. The player can't read the sensor until you allow it.
 
 > **NOTE**
 >
@@ -178,6 +184,16 @@ Click **Save**. Then open your Lift and Learn app in **Engage**, and in the rule
 ![Play rules row with the Commands list open below Select commands](https://support.optisigns.com/hc/article_attachments/58344214615443)
 
 When that rule fires, the player sends the command to the device.
+
+---
+
+## Troubleshooting
+
+If the screen doesn't react to the sensor, check these first.
+
+- **Sensor Add-on isn't in the screen's settings** - The screen's player doesn't support the add-on. On an Android device, install the OptiSigns app from our website instead of Google Play or the Amazon Appstore, and pair the screen with it. See [How to Install OptiSigns as an APK File on Android Devices](https://support.optisigns.com/hc/en-us/articles/1500011891542).
+- **The Trigger Event Viewer shows the sensor port as "not open"** - The player can't open the sensor. Check the cable, and that the COM port and baud rate match your sensor's documentation. On Android, also check that the sensor uses one of the supported USB serial chips listed under What You'll Need.
+- **The USB permission prompt was declined or closed** - Restart the OptiSigns app on the player, then select **OK** when Android asks again. Android may also ask again after the device restarts or the sensor is plugged back in.
 
 ---
 

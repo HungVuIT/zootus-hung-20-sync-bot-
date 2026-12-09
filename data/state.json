@@ -47,6 +47,10 @@
     "chunks_est": 1,
     "content_hash": "72a87c58624bdf3520bfce250ca99cb2b0acf4289d9a0d9fcac7c249fde72220"
   },
+  "connect-chatgpt-claude-and-grok-to-optisigns-digital-signage-with-ai-connector": {
+    "chunks_est": 5,
+    "content_hash": "6b38968cff28a462de57de71d3a4001adfbecef58af9f9a49f9c044f9fb398a9"
+  },
   "creating-and-using-schedules-with-optisigns": {
     "chunks_est": 6,
     "content_hash": "0b8e2b39134bd08631b195d078a9acc8501cbacfae085bc7d9b40b06b9598920"
@@ -170,10 +174,6 @@
   "how-to-use-google-calendar-with-optisigns": {
     "chunks_est": 3,
     "content_hash": "29d7ce810f88cd7b035b251dd4012790abfa64f922ea3bca0b665ec1602ef0c2"
-  },
-  "how-to-use-google-traffic-app": {
-    "chunks_est": 2,
-    "content_hash": "4cd22e00628655f1c700e344645ab2acbbefaa1bae17a93abc2d876d1a208bc3"
   },
   "how-to-use-microsoft-outlook-calendar-with-optisigns": {
     "chunks_est": 5,
@@ -340,8 +340,8 @@
     "content_hash": "37a9e2e5aa60c9ca2473ac40c530d7203835aaeed5c458355a62663507fa84c4"
   },
   "optisigns-iot-sensor-add-on-quick-start": {
-    "chunks_est": 5,
-    "content_hash": "b54dcb35f397467afcb003044737a2ffcf5eaf5fbe7a34e2e5a88b75093b86b0"
+    "chunks_est": 6,
+    "content_hash": "62240456e9ff4e9ecda574462c9065c3add66e886a92e64026db3cf8a4b0daea"
   },
   "optisigns-meeting-viewer-for-zoom": {
     "chunks_est": 7,
