@@ -4,7 +4,7 @@ article_id: 1500012522362
 url: https://support.optisigns.com/hc/en-us/articles/1500012522362-How-to-Use-the-Web-Scripting-App
 section: "Websites & URLs"
 category: "Apps & Integrations"
-updated_at: 2026-12-03T20:22:13Z
+updated_at: 2026-12-09T16:45:03Z
 ---
 
 # How to Use the Web Scripting App
@@ -25,7 +25,7 @@ The Web Scripting app signs in to a website for your screens and opens the page 
 
 > **NOTE**
 >
-> Web Scripting is not supported on Samsung SSSP smart TVs, LG webOS smart TVs or Apple TV devices.
+> Web Scripting is not supported on Samsung smart TVs, LG webOS smart TVs, Apple TV devices, ChromeOS devices running the OptiSigns web app, or Fire TV devices running Vega OS.
 
 ---
 

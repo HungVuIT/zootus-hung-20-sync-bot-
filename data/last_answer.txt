@@ -1,17 +1,20 @@
-16:43:25 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
-16:43:25 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+18:11:11 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
+18:11:11 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
 Q: How do I add a YouTube video?
 
-To add a YouTube video to OptiSigns, you can use either the Embed App or the Streaming App:
+To add a YouTube video to OptiSigns, follow these steps:
 
-* Log in to [app.optisigns.com](https://app.optisigns.com/) and go to **Files/Assets** > **Apps**.
-* **Option 1 (Embed App):** Select **Embed**, enter a name for the asset, paste your YouTube iframe embed code, and click **Save**.
-* **Option 2 (Streaming App):** Select **Streaming App**, enter a name for the asset, paste your video URL, and click **Save**.
-* Assign the newly created asset to your screens, playlists, or schedules.
+1. Log in to the portal at [app.optisigns.com](https://app.optisigns.com/).
+2. Go to **Files/Assets** and click **Apps**.
+3. Search for and select the **YouTube** app, **Embed App**, or **Streaming App**.
+4. Enter an asset **Name**, paste your YouTube video URL or embed code, and click **Save**.
+5. Assign the newly created asset to your screen, playlist, or schedule.
 
-Article URL: https://support.optisigns.com/hc/en-us/articles/360035815114-How-to-use-Embed-App
-Article URL: https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns
+Article URL:
+https://support.optisigns.com/hc/en-us/articles/360035815114-How-to-use-Embed-App
+https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns
+https://support.optisigns.com/hc/en-us/articles/360016382473-How-to-Use-the-Website-App-and-Display-URLs-on-OptiSigns
 
 Grounding sources:
-  - how-to-use-embed-app.md
   - how-to-use-streaming-app-with-optisigns.md
+  - how-to-use-embed-app.md

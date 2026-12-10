@@ -119,9 +119,17 @@
     "chunks_est": 3,
     "content_hash": "36d6eabe3638ed056ac8cd6319567953979eb41234779cab97593fd8a74e6742"
   },
+  "how-to-fix-the-scaling-issue-on-optisigns-android-devices": {
+    "chunks_est": 3,
+    "content_hash": "14155bfab655ab98dddc6a8145f146239d42cf1c86d652f09a9dc76caca18b8a"
+  },
   "how-to-get-the-most-out-of-your-digital-signs": {
     "chunks_est": 1,
     "content_hash": "b476b9545cefff52827fdc5b52ece1d52de4bfe16802c42717b2f948e7a950fb"
+  },
+  "how-to-install-optisigns-as-screensaver-on-roku": {
+    "chunks_est": 1,
+    "content_hash": "a272cd165b8937aa21611e97b2d605d85a65c318f291a91045e3ef4e2608a937"
   },
   "how-to-integrate-api-and-publish-api-data-via-optisync": {
     "chunks_est": 8,
@@ -133,15 +141,15 @@
   },
   "how-to-play-licensed-background-music-on-digital-signs-with-optisound": {
     "chunks_est": 4,
-    "content_hash": "415499fdc8a18baa9e7b47f50f6e7f61107282317d359c2f8c036bd19c968485"
+    "content_hash": "e8f08b6251d952b3a2fc076f119aba4dcdfcf3395ecdb2ace87a4ee836bde3ee"
   },
   "how-to-set-an-asset-to-go-live-or-expire-at-a-specific-time": {
     "chunks_est": 4,
     "content_hash": "218858a94e14a2852d632a9c0ddd97fa506b561fee9cf3282df5048f6f538f47"
   },
   "how-to-set-up-and-manage-optisigns-on-amazon-firetv-and-firesticks": {
-    "chunks_est": 7,
-    "content_hash": "2a68e1795b6fe3a11cbf9f09db670feafac4ba389ca22a35f4909eecac23901e"
+    "chunks_est": 8,
+    "content_hash": "e862a155f93a9e0d6e6ae9771519c2dd4475060837142e0c2e2a308928a2d0a2"
   },
   "how-to-set-up-saml-2-0-with-optisigns-and-google-workspace": {
     "chunks_est": 4,
@@ -175,6 +183,10 @@
     "chunks_est": 3,
     "content_hash": "29d7ce810f88cd7b035b251dd4012790abfa64f922ea3bca0b665ec1602ef0c2"
   },
+  "how-to-use-hdmi-other-video-input-sources-in-with-optisigns": {
+    "chunks_est": 3,
+    "content_hash": "d6b16533be47f0c1d505791cc73be412afdb9c3a53271b06289432eaa4e26ace"
+  },
   "how-to-use-microsoft-outlook-calendar-with-optisigns": {
     "chunks_est": 5,
     "content_hash": "bdb91469b85260d0fc50d813280a7e95ca1e7ae84f19c75569b87bb8d9163a9e"
@@ -191,6 +203,10 @@
     "chunks_est": 3,
     "content_hash": "5f966712ed32c682166846c479cafad3503f8cb70e599f7dac0761d9b1d65270"
   },
+  "how-to-use-rtsp-streams-on-optisigns-devices": {
+    "chunks_est": 3,
+    "content_hash": "ee17ca96909083d113f6395bf2da4bb41f80f56d059fd130bebfac0274d592f7"
+  },
   "how-to-use-secured-dashboard-app": {
     "chunks_est": 2,
     "content_hash": "8ba7a71105dd35079b6b68ec69a5859d7f3dca215014ae39bd642c66a3a0fe8d"
@@ -200,8 +216,8 @@
     "content_hash": "6e7988acaa8add403849ea6f9a5cc18dc30ee2508602c5ba2d1c1dceb723106a"
   },
   "how-to-use-the-25live-app": {
-    "chunks_est": 6,
-    "content_hash": "a2023a75f1da2e59e56754e2922d71885c785c29777bc4567d37826922e098ab"
+    "chunks_est": 7,
+    "content_hash": "9448ccdb1a696e9b02d1cd68687bd6ce32db9a50e4a97922369e27be83eb033d"
   },
   "how-to-use-the-advanced-website-app": {
     "chunks_est": 5,
@@ -235,10 +251,6 @@
     "chunks_est": 2,
     "content_hash": "82abe4b612bb6608ab9a54eaf906edddb1e79f03438b8b6b74cdb4d66c268198"
   },
-  "how-to-use-the-facebook-counter-app": {
-    "chunks_est": 2,
-    "content_hash": "3d40bdb5cd838a93f8f4c24701e527649f0ce9695a4ba09574ca95daed172f31"
-  },
   "how-to-use-the-facebook-page-app": {
     "chunks_est": 4,
     "content_hash": "8c3629132043181edcbf2b438a3f072caf667ff3e1fc764733f2139fd0028d43"
@@ -251,9 +263,9 @@
     "chunks_est": 5,
     "content_hash": "a22a7e49818bff2aec7ee71d6f6f04f392cb23bcebf9f1ab347a88cd082e6415"
   },
-  "how-to-use-the-guardian-news-app": {
-    "chunks_est": 2,
-    "content_hash": "29a43fec5a0c90e924b156920aeb119b73ffb294e4290236d2798a3c81d67202"
+  "how-to-use-the-instagram-app": {
+    "chunks_est": 3,
+    "content_hash": "0a103e5918a95d6f472d084431040dc54f2d9aebeb3dd8c0df3608c06d4918d9"
   },
   "how-to-use-the-live-tv-with-ads-app": {
     "chunks_est": 2,
@@ -263,10 +275,6 @@
     "chunks_est": 4,
     "content_hash": "d9abd0bd48acf1f2addcc66723914179670c3405ffe9451cbb76c3eabc7ce679"
   },
-  "how-to-use-the-new-york-times-app": {
-    "chunks_est": 2,
-    "content_hash": "16786109a4de20c98373b8b0de2b89294aa79853aa355314b6c15ff991319278"
-  },
   "how-to-use-the-news-app": {
     "chunks_est": 2,
     "content_hash": "7c06853316f43846a5f95153c62860c75257f6c83450b202c7f1b006b0606aba"
@@ -275,37 +283,17 @@
     "chunks_est": 6,
     "content_hash": "4f6dbf0d9349133ed10650a43b9994492dce8b60916fd0e3af0b22ce7f260886"
   },
-  "how-to-use-the-simple-calendar-app": {
-    "chunks_est": 2,
-    "content_hash": "6c9f2281c9083438b5ea42ae0d82f299ef66bd7645e0f6bed40e8ac55e9b012f"
-  },
-  "how-to-use-the-simple-clock-app": {
-    "chunks_est": 3,
-    "content_hash": "16fca5db71cac1251d1a2c3a2a5094eb52be7b54d000fe6219bb13079f62039e"
-  },
-  "how-to-use-the-stock-app": {
-    "chunks_est": 2,
-    "content_hash": "526572f31cd731d9bae2f23e040cda5d9956eb43ad27e3b211400e56e8da1ff1"
-  },
   "how-to-use-the-techcrunch-news-app": {
     "chunks_est": 2,
     "content_hash": "f0c4b18d399b72439a90542a72a0af63e91be023ddfb05c24bc3dcf84de7dca7"
-  },
-  "how-to-use-the-twitch-app": {
-    "chunks_est": 2,
-    "content_hash": "60327a80a2d4d99b03240a93fb76c49d7e3f7a6d15905edda6082756f47df771"
   },
   "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns": {
     "chunks_est": 2,
     "content_hash": "c3e6f1e9084db77c05fa1b437c0241baa275bbe3f7bb4192be996e53654a6f3c"
   },
-  "how-to-use-the-wall-street-journal-app": {
-    "chunks_est": 2,
-    "content_hash": "ec30fe84dab4cedb5f30a0add9864850190c377be46e9450b98277e58beb55a4"
-  },
   "how-to-use-the-web-scripting-app": {
     "chunks_est": 5,
-    "content_hash": "a150a9c070612426e639d738a023f8fda15f6c0d11ce29dfc622026613ded551"
+    "content_hash": "81f845f6c7ceb164943504b6b1c280014e9a5622fdb245713764007c6b55b5cb"
   },
   "how-to-use-the-website-app-and-display-urls-on-optisigns": {
     "chunks_est": 2,
@@ -314,10 +302,6 @@
   "how-to-use-trash-to-restore-deleted-content": {
     "chunks_est": 3,
     "content_hash": "6b8bf7ec1f5189380b68ed8f1809e9eff950783f4c0cc49e565dc03f3a31cbe0"
-  },
-  "how-to-use-world-clock-app": {
-    "chunks_est": 1,
-    "content_hash": "7686f976ab12f842711f95c19a23eacc312f4d1468b2982607630c0a65a9ef65"
   },
   "install-optisigns-as-channel-or-app-on-roku": {
     "chunks_est": 3,
@@ -363,6 +347,14 @@
     "chunks_est": 6,
     "content_hash": "4db7728544ae2f33e52fbe2e0eda31437ae8eaa72da2a1da778e68e3a2591fa0"
   },
+  "roku-release-notes-limitation": {
+    "chunks_est": 1,
+    "content_hash": "e9ec6f91a9d0a28911546b737450f3e452820b4d3496d035a68b8bbaeffbd006"
+  },
+  "roku-troubleshooting-guide": {
+    "chunks_est": 2,
+    "content_hash": "ea75014057bfb7b9514fa9f4fd848e45244f01052bb63edd40a4bb40507f7cce"
+  },
   "saml-integration-strategies-best-practices": {
     "chunks_est": 3,
     "content_hash": "c9234ec87f00152c1d27e37da50743e6fe845dd66db0cea0904ea59c21ee4a08"
@@ -374,6 +366,10 @@
   "update-optisigns-player-on-optisigns-pro-player-gen-2-via-script": {
     "chunks_est": 1,
     "content_hash": "cf734a449d8a5d6bcd48d75b078aa77aa771e0eed25f1d9e88ca7d42221cd4c0"
+  },
+  "what-happen-if-internet-connection-is-lost": {
+    "chunks_est": 1,
+    "content_hash": "c0d76c6da5b9c792b6ce6769c8ed895c4224e408b7d1e86d585037b20800f932"
   },
   "what-hardware-and-devices-are-supported": {
     "chunks_est": 2,
@@ -390,6 +386,10 @@
   "whitelist-optisigns-ip-addresses-ports": {
     "chunks_est": 3,
     "content_hash": "aeab4ff3b5e6955ef8077f663b0457bb34f19319223455d8c384fc28a5f250bd"
+  },
+  "why-does-my-screen-show-as-offline-on-the-web-portal": {
+    "chunks_est": 1,
+    "content_hash": "d6f1178aaddebe5c279d6deaa99960200614502f8b75eec84b1771a9a8985335"
   },
   "widgets-in-designer": {
     "chunks_est": 9,

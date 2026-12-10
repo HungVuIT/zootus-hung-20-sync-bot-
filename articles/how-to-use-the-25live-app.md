@@ -4,170 +4,178 @@ article_id: 58092679349907
 url: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
 section: "Calendar"
 category: "Apps & Integrations"
-updated_at: 2026-11-30T20:36:40Z
+updated_at: 2026-12-09T18:21:27Z
 ---
 
 # How to Use the 25Live App
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/58092679349907-How-to-Use-the-25Live-App
 
-### In this article, we'll show how to display your 25Live events on your digital signs with OptiSigns.
+### In this article, we'll show how to display events from your 25Live calendar on your digital signs with OptiSigns.
 
-With the 25Live app, it's possible to display the published events from your CollegeNET 25Live calendar on your digital signs. Show a campus-wide agenda, the day's schedule for one room, or a sign beside a room's door that shows whether it's free right now. The app refreshes on its own, so your screens stay current as events change.
+The 25Live app shows the published events from your CollegeNET 25Live calendar on your screens. Use it for a campus-wide list of what's happening today, the day's schedule for a single room, or a sign by a room's door that shows whether the room is in use right now. Your screens keep themselves up to date as events change in 25Live.
 
-![25Live app Agenda layout listing the events happening now and later today, with times and rooms](https://support.optisigns.com/hc/article_attachments/58092665632275)
+![25Live Agenda layout listing the events happening now and later today, with their times and rooms](https://support.optisigns.com/hc/article_attachments/58426098043411)
 
-The app only reads and displays events. It never books rooms or changes anything in 25Live.
-
-Let's get started.
+The app only reads your calendar. It never books rooms or changes anything in 25Live.
 
 ---
 
 ## What You'll Need
 
-- An OptiSigns account - the 25Live app is available on [every plan, including **Free**](https://www.optisigns.com/pricing)
-- The link to a **published** 25Live Publisher calendar. Your 25Live administrator can give you this link. No 25Live username, password or API key is needed.
+- An OptiSigns account on the [**Pro Plus Plan** or higher](https://www.optisigns.com/pricing)
+- The link to a **published** 25Live Publisher calendar. Your 25Live administrator can give you this link. You don't need a 25Live username, password or API key.
 - An [OptiSigns-enabled device](https://support.optisigns.com/hc/en-us/articles/360021855653)
 - A screen, set up and paired with OptiSigns ([see our Getting Started guide](https://support.optisigns.com/hc/en-us/articles/18823504383891))
 
+### Plan and App Limits
+
+The 25Live app is available on the **Pro Plus Plan** and every higher plan. On a lower plan, clicking the 25Live app opens the **Change Plan** window so you can upgrade.
+
+Each account can have up to **3** 25Live apps at a time. Every team in an account gets its own 3, and a sub-account counts as its own account. Moving a 25Live app to Trash frees up its spot.
+
+> **NOTE**
+>
+> Need more than 3 25Live apps? Contact [support@optisigns.com](mailto:support@optisigns.com) and tell us how you plan to use them. Our Support team can raise the limit for your account.
+
+### How It Works
+
+When you add your calendar link and click **Apply**, OptiSigns reads the calendar and fills the app's lists with its rooms, event types and organizations. You then choose a layout, narrow down which events appear, and save. From then on, the app checks your calendar for new and changed events on its own schedule, every 15 minutes by default.
+
 > **TIP**
 >
-> To control exactly which events appear on your signs, ask your 25Live administrator for a Publisher calendar made just for signage.
+> To control exactly which events reach your signs, ask your 25Live administrator for a Publisher calendar made just for signage.
 
 ---
 
 ## Creating a 25Live App
 
-From the OptiSigns portal, go to **Files/Assets** and select **Apps**.
+From the OptiSigns portal, go to **Files/Assets** and click **Apps**.
 
-![OptiSigns Files/Assets page with the Apps button highlighted](https://support.optisigns.com/hc/article_attachments/58092618901267)
+![OptiSigns Files/Assets page with the Apps button highlighted](https://support.optisigns.com/hc/article_attachments/58426098044435)
 
-Search for **25Live** and select the **25Live** app.
+Search for **25Live** and click the **25Live** app.
 
-![Add App dialog searched for 25Live, with the 25Live app card highlighted](https://support.optisigns.com/hc/article_attachments/58092645671955)
+![Add App dialog searched for 25Live, with the 25Live app card highlighted](https://support.optisigns.com/hc/article_attachments/58426098046739)
 
-Paste your Publisher calendar link into **Calendar feed link**, then click **Apply**. The app reads your calendar and fills in its rooms, event types and organizations so you can choose from them below. It also sets the **Time zone** from the calendar.
+Type a **Name** for your app. The name helps you find the app in OptiSigns and isn't shown on your screens.
 
-![25Live form with a Name and a Publisher calendar link filled in, and the Apply button highlighted](https://support.optisigns.com/hc/article_attachments/58092666107155)
+Paste your Publisher calendar link into **Calendar feed link** and click **Apply**. OptiSigns reads your calendar, fills in its rooms, event types and organizations, and sets the **Time zone** to match the calendar.
 
-> **NOTE**
->
-> Only 25Live Publisher links starting with **https://25livepub.collegenet.com/calendars/** work. Other calendar links, including **webcal://** links, can't be used.
-
-Now fill in the following:
-
-- **Name** - The name of your 25Live asset. This is for organizational purposes within OptiSigns only and will not display on your screens.
-- **Layout** - What your sign shows. See below.
-- **Design** - How the layout looks: **Timetable** (the default), **Campus panel**, **Day ruler**, **Photo board** or **Status field**. Switching designs keeps your other settings. With **Photo board**, also add a **Photo**.
-- **Room on this sign** - The room the sign is for. Only shown with the **Room schedule** and **Room sign** layouts.
-- **Event** - The event to follow. Only shown with the **Event rooms** layout, and lists events that use two or more rooms in the next 30 days.
-- **Title shown on screen** - The title at the top of the screen. Leave it blank to use the calendar's name from 25Live.
-
-![Layout dropdown open, listing Agenda, Event rooms, Room schedule and Room sign](https://support.optisigns.com/hc/article_attachments/58092641352211)
-
-There are four layouts:
-
-- **Agenda** - Events across many rooms, as shown at the top of this article. This is the default.
-- **Room schedule** - One room's day, with what's on now and next.
-- **Room sign** - One room, now and next. When nothing is booked, it shows the room as available.
-- **Event rooms** - One event and the rooms it's using.
-
-**Room Schedule**
-
-![25Live Room schedule layout listing today's events in one room](https://support.optisigns.com/hc/article_attachments/58092646232851)
-
-**Room Sign**
-
-![25Live Room sign layout showing the room In use, minutes left, and what's on now, next and later](https://support.optisigns.com/hc/article_attachments/58092657235987)
-
-**Event Rooms**
-
-![25Live Event rooms layout showing one event and the two rooms it's using](https://support.optisigns.com/hc/article_attachments/58092657433491)
-
-The screen adjusts the layout to landscape or portrait on its own. There's no setting for it.
-
----
-
-## Event Filters
-
-The **Event Filters** section chooses which events show. When you click **Apply**, the lists fill in from your calendar with everything ticked, so all published events appear until you narrow them down.
-
-- **Rooms** - Pick rooms, or type a word and press Enter to show every room whose name contains it, including rooms added later. Only available with the **Agenda** layout.
-- **Event types** - Only events of the ticked types show. Every type except maintenance is ticked by default.
-- **Organizations** - Only events from the ticked organizations show. Every organization is ticked by default.
-- **Calendars** - Only shown when your link combines several calendars. Only events from the ticked ones show.
-- **Hide events expecting fewer than** - Hides events with fewer expected people, and events with no headcount in 25Live.
-- **Only show events containing** - Shows only events whose title or organization has a word starting with one of these.
-- **Hide events containing** - Hides events whose title or organization has a word starting with one of these.
-
-![Event Filters section with the Event types list highlighted, every type ticked](https://support.optisigns.com/hc/article_attachments/58092620060179)
-
-> **NOTE**
->
-> On a **Room sign** or **Room schedule**, an event you've filtered out still shows as **Reserved**, so the room never looks free by mistake.
-
----
-
-## Display, Theme and Advanced Settings
-
-The **Display Options** section controls what's shown and how much fits on screen:
-
-- **Show events for** - **Now and next**, **Today** (the default), **Today and tomorrow**, **Next 7 days** or **Custom**, up to 30 days ahead. Agenda only.
-- **Hours to show** - Only events during these hours show: **Full day** (the default), **7 AM to 11 PM**, **8 AM to 5 PM**, **9 AM to 5 PM** or **Custom**.
-- **When there are more** - **Page through** shows one page at a time; **Scroll** moves the list up slowly.
-- **Event details to show** - Choose which details appear with each event, such as **Time**, **Room**, **Organization** and **Event type**.
-- **Hide past events** - Removes events once they've ended. On by default.
-- **Starting soon alert** - Marks an event as starting soon this long before it begins, from 5 to 60 minutes. The default is 15 minutes; choose **Off** to turn it off.
-- **Show free time** - Shows the free time between events. Room schedule only, on by default.
-- **Overnight & multi-day events** - Show them on every day they span (the default), or on their start day only.
-- **Empty schedule message** - Your own text for when there are no events. Leave it blank to show the default message.
-
-![Display Options section with Show events for highlighted, set to Today](https://support.optisigns.com/hc/article_attachments/58092620166035)
-
-The **Theme Settings** section sets the look:
-
-- **Theme** - **Light** (the default), **Dark** or **Custom**. Choose **Custom** to pick your own colors.
-- **Logo** - Add your school's logo.
-- **Font size** - How large the text appears.
-- **Show event titles in all caps** - Off by default.
-
-The **Advanced** section holds the remaining options:
-
-- **Time format** - **12-hour** (the default) or **24-hour**.
-- **Date format** - How dates are written.
-- **Time zone** - Set from the calendar when you click **Apply**. Screens in another time zone still show campus time.
-- **Language** - **English** (the default), **Español**, **Français**, **Deutsch** or **Svenska**.
-- **Check for changes every** - How often the app reads your calendar for new or changed events: **10**, **15** (the default), **30** or **60** minutes.
-
-Now hit **Save**. You'll have created a 25Live app, and it will appear in your **Files/Assets**.
-
-![Saved 25Live app with the calendar link locked and the Refresh Data button highlighted](https://support.optisigns.com/hc/article_attachments/58092642343699)
+![25Live settings with a Name and calendar link entered and the Apply button highlighted](https://support.optisigns.com/hc/article_attachments/58426098047251)
 
 > **IMPORTANT**
 >
-> Once the app is saved, its calendar link can't be changed. To show a different calendar, create a new 25Live app.
+> Only 25Live Publisher links that start with **https://25livepub.collegenet.com/calendars/** can be read. Other calendar links, including **webcal://** links, don't work.
 
-To pull in changes right away instead of waiting for the next check, double-click your 25Live app in **Files/Assets** and click **Refresh Data**. You'll see **Data refreshed**, and your screens update within a minute or two.
+Next, choose what your sign shows and which events appear, as described below.
 
 ---
 
-## Deploying a 25Live App
+## Choosing What Your Sign Shows
 
-To push your 25Live app to a screen, go to the **Screens** tab, then click **Edit** next to the screen you want to display it on.
+Open the **Layout** menu to choose what your sign shows.
 
-![Screens list with the Edit button highlighted on a screen row](https://support.optisigns.com/hc/article_attachments/58092642481555)
+![Layout menu open, listing Agenda, Event rooms, Room schedule and Room sign](https://support.optisigns.com/hc/article_attachments/58426098048019)
 
-The **Edit Screen** pop-up will appear. Select **Asset** under **Content Type**, then hit **Change** next to **Selected Asset**.
+- **Agenda** - Events across many rooms. This is the default, shown at the top of this article.
+- **Room schedule** - One room's events for the day, including what's on now and next.
+- **Room sign** - One room, now and next. When nothing is booked, the sign shows the room as available.
+- **Event rooms** - One event and every room it's using.
 
-![Edit Screen dialog with Content Type set to Asset and the Change button highlighted](https://support.optisigns.com/hc/article_attachments/58092667710355)
+![Room schedule layout listing the day's events in one room](https://support.optisigns.com/hc/article_attachments/58426098051347)
 
-The **Select Asset** window will open. Search for your 25Live app, click it, then hit **Select**.
+![Room sign layout showing the room available until 5:00 PM, with what's on now, next and later today](https://support.optisigns.com/hc/article_attachments/58426098051731)
 
-![Select Asset dialog with the 25Live asset selected](https://support.optisigns.com/hc/article_attachments/58092658344339)
+![Event rooms layout showing one event and the two rooms it's using](https://support.optisigns.com/hc/article_attachments/58426098051987)
 
-Back in **Edit Screen**, hit **Save**. Your events will now display on your screen.
+Then fill in the rest of the main settings:
 
-Your 25Live app can also be displayed in a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843) or Schedule, or as one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
+- **Design** - The look of the layout: **Timetable** (the default), **Campus panel**, **Day ruler**, **Photo board** or **Status field**. Your other settings stay the same when you switch. **Photo board** also needs a **Photo**.
+- **Room on this sign** - The room the sign is for. Appears with the **Room schedule** and **Room sign** layouts.
+- **Event** - The event to follow. Appears with the **Event rooms** layout and lists events that use two or more rooms in the next 30 days.
+- **Title shown on screen** - The title at the top of your sign. Leave it empty to use the calendar's name from 25Live.
+
+Your sign fits itself to landscape or portrait screens, so there's no orientation setting.
+
+### Event Filters
+
+Open **Event Filters** to choose which events appear. After you click **Apply**, every list is filled in from your calendar, so all published events show until you narrow them down.
+
+- **Rooms** - Pick rooms, or type a word and press Enter to include every room whose name contains it, even rooms added later. **Agenda** layout only.
+- **Event types** - Shows only events of the selected types. Every type except maintenance is selected at first.
+- **Organizations** - Shows only events from the selected organizations. Every organization is selected at first.
+- **Calendars** - Appears only when your link combines several calendars. Shows only events from the selected ones.
+- **Hide events expecting fewer than** - Hides events with a smaller expected headcount, and events with no headcount in 25Live.
+- **Only show events containing** - Shows only events whose title or organization has a word starting with one of these words.
+- **Hide events containing** - Hides events whose title or organization has a word starting with one of these words.
+
+![Event Filters section with the Event types list highlighted](https://support.optisigns.com/hc/article_attachments/58426098052115)
+
+> **NOTE**
+>
+> On a **Room sign** or **Room schedule**, an event you've filtered out still shows as **Reserved**, so the room never looks free when it isn't.
+
+### Display Options
+
+Open **Display Options** to control what each event shows and how much fits on your screen.
+
+- **Show events for** - **Now and next**, **Today** (the default), **Today and tomorrow**, **Next 7 days** or **Custom**, up to 30 days ahead. **Agenda** layout only.
+- **Hours to show** - Shows only events during these hours: **Full day** (the default), **7 AM to 11 PM**, **8 AM to 5 PM**, **9 AM to 5 PM** or **Custom**.
+- **When there are more** - **Page through** shows one page of events at a time. **Scroll** moves the list slowly upward.
+- **Event details to show** - The details listed with each event, such as **Time**, **Room**, **Organization** and **Event type**.
+- **Hide past events** - Removes events once they've ended. On by default.
+- **Starting soon alert** - Marks an event as starting soon, from **5 min before** to **60 min before**. The default is **15 min before**. Choose **Off** to turn it off.
+- **Show free time** - Shows the free time between events. **Room schedule** layout only, on by default.
+- **Overnight & multi-day events** - **Show on every day it spans** (the default) or **Show on start day only**.
+- **Empty schedule message** - Your own text for when there are no events to show. Leave it empty for the default message.
+
+![Display Options section with Show events for highlighted, set to Today](https://support.optisigns.com/hc/article_attachments/58426065885971)
+
+### Theme Settings and Advanced
+
+Open **Theme Settings** to set the look of your sign:
+
+- **Theme** - **Light** (the default), **Dark** or **Custom**. Choose **Custom** to pick your own **Colors**.
+- **Logo** - Your school's logo.
+- **Font size** - How large the text is.
+- **Show event titles in all caps** - Off by default.
+
+Open **Advanced** for the remaining settings:
+
+- **Time format** - **12-hour (2:30 PM)** (the default) or **24-hour (14:30)**.
+- **Date format** - How dates are written.
+- **Time zone** - Set from your calendar when you click **Apply**. Screens in another time zone still show campus time.
+- **Language** - **English** (the default), **Español**, **Français**, **Deutsch** or **Svenska**.
+- **Check for changes every** - How often the app reads your calendar: **10 minutes**, **15 minutes** (the default), **30 minutes** or **60 minutes**.
+
+### Saving and Refreshing Your App
+
+When your settings are ready, click **Save**. Your 25Live app is now in your **Files/Assets**.
+
+Once the app is saved, its calendar link is locked. To show a different calendar, create a new 25Live app.
+
+Your app checks for changes on its own. To pull in a change right away, double-click the app in **Files/Assets** and click **Refresh Data**. Your screens update within a minute or two.
+
+![Saved 25Live app with its calendar link locked and the Refresh Data button highlighted](https://support.optisigns.com/hc/article_attachments/58426065886355)
+
+---
+
+## Showing Your 25Live App on Screens
+
+Go to **Screens** and click **Edit** (the pencil icon) next to the screen that should show your events.
+
+![Screens list with the Edit pencil icon highlighted on a screen](https://support.optisigns.com/hc/article_attachments/58426098057491)
+
+In the **Edit Screen** window, set **Content Type** to **Asset**, then click **Change** next to **Selected Asset**.
+
+![Edit Screen window with Content Type set to Asset and the Change button highlighted](https://support.optisigns.com/hc/article_attachments/58426065887635)
+
+Search for your 25Live app, click it, and click **Select**. Then click **Save**. Your events now show on that screen.
+
+![Select Asset window with the 25Live app selected](https://support.optisigns.com/hc/article_attachments/58426098059795)
+
+You can also add your 25Live app to a [Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843) or a Schedule, or put it in one zone of a [Split Screen](https://support.optisigns.com/hc/en-us/articles/360026559573).
 
 ---
 
@@ -175,37 +183,49 @@ Your 25Live app can also be displayed in a [Playlist](https://support.optisigns.
 
 Here are a few of the more common issues our customers may face when using the 25Live app, and how to solve them.
 
+#### "Not supported in Free Plan" on My 25Live App
+
+Your account is on a plan below Pro Plus, so your 25Live apps in **Files/Assets** carry this badge (it names your current plan, for example **Not supported in Free Plan** or **Not supported in Standard Plan**). You can't open, edit or duplicate them, or assign them to more screens, until you upgrade to the [**Pro Plus Plan** or higher](https://www.optisigns.com/pricing). 25Live signs that are already on your screens keep playing.
+
+#### The Change Plan Window Opens When I Click the 25Live App
+
+The 25Live app needs the Pro Plus Plan or higher. Choose Pro Plus or a higher plan to continue. On a sub-account, or if you can't manage billing, you'll see **Please contact your account admin to upgrade your plan.** instead. Ask your account admin to upgrade.
+
+#### "Limit Reached" When Adding a 25Live App
+
+The message reads **25Live is maxed out. To create more 25Live, please contact support@optisigns.com with more details on how you would be using 25Live in your organization.** Your account or team already has 3 25Live apps. Move one you no longer need to Trash, or contact [support@optisigns.com](mailto:support@optisigns.com) to have your limit raised.
+
 #### "Paste a 25Live Publisher calendar link" or "Only 25Live Publisher calendar links can be read"
 
-The link isn't a 25Live Publisher calendar link. Ask your 25Live administrator for the Publisher link, which starts with **https://25livepub.collegenet.com/calendars/**.
+The link isn't a 25Live Publisher calendar link. Ask your 25Live administrator for the Publisher link. It starts with **https://25livepub.collegenet.com/calendars/**.
 
 #### "The calendar did not answer in time" or "The calendar could not be reached"
 
-25Live didn't respond. Wait a moment, then click **Apply** again.
+25Live didn't respond. Wait a moment and click **Apply** again.
 
 #### "Too many imports in a minute" or "The calendar is limiting requests"
 
-Wait a minute, then click **Apply** (or **Refresh Data**) again.
+Wait a minute, then click **Apply** or **Refresh Data** again.
 
 #### "The calendar has no events in the next months"
 
-The calendar has no published events coming up. Check with your 25Live administrator that events are published to it.
+The calendar has no upcoming published events. Ask your 25Live administrator to check that events are published to it.
 
 #### "Click Apply to read the calendar, then Save"
 
-You tried to save before the calendar was read. Click **Apply** next to **Calendar feed link** first, then **Save**.
+You clicked **Save** before the calendar was read. Click **Apply** next to **Calendar feed link** first, then **Save**.
 
 #### No Events Show on the Screen
 
-The calendar may have no published events in the time range you chose, or your **Event Filters** may be hiding them. Widen **Show events for** or **Hours to show**, or clear your filters.
+There may be no published events in the time you chose, or your **Event Filters** may be hiding them. Widen **Show events for** or **Hours to show**, or loosen your filters.
 
 #### A Room Is Missing From the List
 
-A room only appears once it has a published event in 25Live. After that, open the saved app and click **Refresh Data**.
+A room appears only once it has a published event in 25Live. After that, open the saved app and click **Refresh Data**.
 
 #### My Screen Isn't Showing the Latest Changes
 
-The app checks your calendar on the schedule set in **Check for changes every**. Click **Refresh Data** to update right away. If 25Live can't be reached, your screen keeps showing the last events it read.
+The app checks your calendar as often as **Check for changes every** says. Click **Refresh Data** to update right away. If 25Live can't be reached, your screen keeps showing the last events it read.
 
 25Live is a registered trademark of CollegeNET, Inc.
 
