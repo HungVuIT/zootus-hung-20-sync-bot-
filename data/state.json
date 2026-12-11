@@ -60,8 +60,8 @@
     "content_hash": "4ddacaa682cf6fffabca2d5cbdae726f9c5c8ebd04eaa1e15e59aaae1646342e"
   },
   "edit-screen-what-does-each-option-do": {
-    "chunks_est": 5,
-    "content_hash": "9c814961ee4509c7f57de6b6f5d289e91a52578f22bb85e4565759ca4775f7f2"
+    "chunks_est": 7,
+    "content_hash": "f388c92edc38230a569c462c1bcdfd5e768d1f09fda10a0260b997167a92e4fa"
   },
   "how-can-i-remove-delete-uploaded-files-or-assets": {
     "chunks_est": 1,
@@ -80,8 +80,8 @@
     "content_hash": "b3cb84c24cb4c073e54783cb6951cb34deef0fb1cf748682b2df2da4e9b4bbae"
   },
   "how-to-create-and-use-the-split-screen-app": {
-    "chunks_est": 4,
-    "content_hash": "825f0dae6c41d8946c0cd2914df5f351be91e5309fe177fb1a8ed5844dcaa1b6"
+    "chunks_est": 6,
+    "content_hash": "949027101beecba6d1e7cc77630db650dd6366957c9b3e98251f130e82847422"
   },
   "how-to-create-and-use-the-yelp-app": {
     "chunks_est": 2,
@@ -247,10 +247,6 @@
     "chunks_est": 3,
     "content_hash": "c872b39bf836c25e63372880f4283659847aa46db92096fd1fb58b06615a1d64"
   },
-  "how-to-use-the-espn-news-app": {
-    "chunks_est": 2,
-    "content_hash": "82abe4b612bb6608ab9a54eaf906edddb1e79f03438b8b6b74cdb4d66c268198"
-  },
   "how-to-use-the-facebook-page-app": {
     "chunks_est": 4,
     "content_hash": "8c3629132043181edcbf2b438a3f072caf667ff3e1fc764733f2139fd0028d43"
@@ -283,13 +279,13 @@
     "chunks_est": 6,
     "content_hash": "4f6dbf0d9349133ed10650a43b9994492dce8b60916fd0e3af0b22ce7f260886"
   },
-  "how-to-use-the-techcrunch-news-app": {
-    "chunks_est": 2,
-    "content_hash": "f0c4b18d399b72439a90542a72a0af63e91be023ddfb05c24bc3dcf84de7dca7"
-  },
   "how-to-use-the-viva-engage-app-formerly-yammer-on-optisigns": {
     "chunks_est": 2,
     "content_hash": "c3e6f1e9084db77c05fa1b437c0241baa275bbe3f7bb4192be996e53654a6f3c"
+  },
+  "how-to-use-the-waitwhile-app": {
+    "chunks_est": 3,
+    "content_hash": "d3da1d3b97febcce493f1eeab57975ec565567255e15f1af416451397d6f1b39"
   },
   "how-to-use-the-web-scripting-app": {
     "chunks_est": 5,
@@ -310,6 +306,10 @@
   "lg-webos-signage-commercial-grade": {
     "chunks_est": 5,
     "content_hash": "f9bc1730b14992274eb8a29d257f937e430144ac31cdaa6fb637612b75018007"
+  },
+  "list-of-supported-cities-for-weather-wall-city-themes": {
+    "chunks_est": 2,
+    "content_hash": "47ae73112ee3aee09693ede86aa5e99641d2b15b721a17d9d842f98a8eb47cae"
   },
   "making-a-video-wall-with-optisigns-video-wall-app": {
     "chunks_est": 7,

@@ -1,186 +1,200 @@
 ---
-title: "Edit Screen: What does each option do?"
+title: "Edit Screen: What Does Each Option Do?"
 article_id: 360048914673
-url: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do
+url: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do
 section: "OptiSigns Player Software"
 category: "Troubleshooting"
-updated_at: 2026-12-04T20:39:58Z
+updated_at: 2026-12-10T20:16:17Z
 ---
 
-# Edit Screen: What does each option do?
+# Edit Screen: What Does Each Option Do?
 
-Article URL: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-does-each-option-do
+Article URL: https://support.optisigns.com/hc/en-us/articles/360048914673-Edit-Screen-What-Does-Each-Option-Do
 
-### OptiSigns gives you unparalleled customization options for your digital signs with its Edit Screen feature. Each setting will be thoroughly explained to ensure you can effectively manage and customize your digital signage.
+### In this article, we'll walk through every option in Edit Screen, so you know exactly what each one does.
 
-In this article:
+Edit Screen is where you control everything about a screen: what it plays, how it looks, when it runs and how you manage the device behind it.
+
+---
+
+## What You'll Need
+
+- An OptiSigns account with at least one screen.
+- Permission to edit screens in your account.
+
+Not every option appears for every screen. Some depend on your OptiSigns plan, and some on the type of device. Where an option only works on certain devices, we say which below. If you don't see an option described here, your device type or plan doesn't offer it.
+
+---
+
+## Open Edit Screen
+
+Go to **Screens** and click **Edit** next to the screen you want to change. You can also click the screen's name.
+
+![Screens list with the Edit button on a screen highlighted](https://support.optisigns.com/hc/article_attachments/58472009860883)
+
+---
+
+## Choose What Your Screen Plays
+
+The top of Edit Screen holds the basics.
+
+![Edit Screen with Device Name, Tags, Content Type, Selected Asset and Orientation](https://support.optisigns.com/hc/article_attachments/58472009863187)
+
+- **Device Name** - The name you see in the portal. It doesn't show on the screen.
+- **Tags** - Labels that help you organize, search for and push content to groups of screens.
+- **Content Type** - What the screen plays:
+- **Asset** - A single file or app, such as an image, video or Weather app.
+- **Playlist** - A series of content that plays in order, on a loop.
+- **Schedule** - Different content at different times.
+- **Stop Playing** - The screen stops showing content.
+- **Selected Asset**, **Selected Playlist** or **Selected Schedule** - The content itself. For an asset, click **Change** to pick one. For a playlist or schedule, pick one from the list.
+- **Scale** - Appears when the selected asset is an image, video or document. Sets how it fits the screen:
+- **None** - Original size, centered.
+- **Fit** - As large as possible without distortion. You may see bars at the edges.
+- **Stretch** - Fills the whole screen. The content may look distorted.
+- **Zoom** - Fills the whole screen by cropping the edges.
+- **Duration (seconds)** - Appears for some documents, such as PDFs. Sets how long the whole document stays on screen, with at least 4 seconds per page.
+- **Orientation** - Turns the content to match how the screen is mounted: **Landscape**, **Rotate 90 degrees**, **Rotate 180 degrees** or **Rotate 270 degrees**.
+
+If the screen is showing temporary content, or has a content change scheduled to go live, you'll see it here too, with a button to cancel it.
+
+---
+
+## Operational Schedule and Background Music
+
+Click a section's name to open it.
+
+![Operational Schedule and Background Music sections with the schedule edit button highlighted](https://support.optisigns.com/hc/article_attachments/58472009864467)
+
+**Operational Schedule** sets when the device and TV turn on and off, the volume and brightness, and when the device downloads new content. Screens use **Every day 04:00AM - 11:59PM** by default. Choose **None** for no schedule, pick one of your own schedules, or choose **+ New** to build one. Click the pencil button to edit the selected schedule. Custom schedules need the Pro Plus plan. To learn more, see [How To Create and Use Operational Schedules (HDMI-CEC, RS-232)](https://support.optisigns.com/hc/en-us/articles/28598173096723).
+
+Operational Schedule isn't available on Roku, Apple TV or Samsung Tizen smart TVs. It does work on Samsung commercial displays (SSSP).
+
+**Background Music** plays licensed music behind your content with OptiSound. Click **Activate** to add the screen to a music zone. Then use **Priority Audio** to choose which plays when your content has sound: **Background Music** or **Playlist Video**. To learn more, see [How to Play Licensed Background Music on Digital Signs with OptiSound](https://support.optisigns.com/hc/en-us/articles/40671590645651).
+
+Background Music works on Android devices, iPhone, iPad, Apple TV, OptiSigns Pro players and the OptiStick Gen5, and on the Windows, Mac and Linux players from version 5.7.2.
+
+---
+
+## Advanced Settings
+
+Click **Advanced** to see more ways to set up the screen.
+
+![Advanced section open in Edit Screen, with the Advanced heading highlighted](https://support.optisigns.com/hc/article_attachments/58471984815251)
+
+- **Functional Location** - The part of your account this screen belongs to, such as a store or a floor. Click **Change** to pick one.
+- **Location** - The screen's address. It places the screen on the Screens map.
+- **Background Type** - What shows behind your content when it doesn't fill the screen: **Default**, **Color**, **Image** or **Transparent**.
+- **Content Tag Rule** - Controls which items in a playlist play on this screen. A single asset assigned straight to the screen always plays. See [How to Use Content Tags in The Playlist](https://support.optisigns.com/hc/en-us/articles/20879903340947).
+- **Sync Play** - Keeps playback in step across your screens. Not on Roku. See [Synchronized Playback (Sync Play) Feature](https://support.optisigns.com/hc/en-us/articles/4412065189267).
+- **Video Player** - Which video player to use. Linux players only.
+- **Show Downloading Status** - Shows progress on the screen while content downloads.
+- **Preload Assets in Playlist** - Loads the next items in a playlist in the background, for smoother playback. If your web pages have animations or live content, you may want to turn this off. Not on Roku or web-based players.
+- **Show Offline Indicator** - Shows an icon on the screen when it loses its internet connection. Not on Roku, BrightSign or LG webOS Signage. See [Show Offline Indicator Feature](https://support.optisigns.com/hc/en-us/articles/12498801963027).
+- **Mute** - Turns off the sound. Not on the Amazon Signage Stick.
+
+### Remote Commands
+
+The row of buttons at the bottom of Advanced sends commands to the device. Hover over a button to see its name.
+
+- **Reboot** - Restarts the device.
+- **Camera** - Takes a screenshot of what the screen is showing.
+- **Wi-Fi** - Adds or removes Wi-Fi networks.
+- **Globe** - Changes the device's time zone.
+- **Info** - Shows the information the device reports about itself.
+- **History** - Shows the remote commands sent to the device.
+
+Click the arrow at the end of the row for more commands, such as **Refresh & Relaunch**, **Send HDMI CEC**, **Send RS232**, **Storage Details**, **Install OptiSigns Versions**, **Disable Auto Update** and **Install APK**.
+
+![Remote command buttons with the arrow for more commands open](https://support.optisigns.com/hc/article_attachments/58472009865491)
+
+Which commands you see depends on the device and your plan. The full set is for OptiSigns players, and some commands, like **Send HDMI CEC** and **Install APK**, are for Android devices only. To learn more, see [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554).
+
+---
+
+## More Settings
+
+Click **More** below the remote command buttons for the rest of the settings.
+
+![More settings open below the remote commands, with the More toggle highlighted](https://support.optisigns.com/hc/article_attachments/58471984816275)
 
 > **NOTE**
 >
-> If you're new to OptiSigns, you'll be using one of two interfaces: the **1.0** interface, or the **Updated** interface. For your convenience, we've provided screenshots of each.
+> Settings with an **Activate** button take effect as soon as you confirm. You don't need to click **Save** for them.
+
+- **Lock Down** - Hides the OptiSigns menu and controls on the screen, so viewers can't change anything or close the app. Viewers can still use a kiosk app. Once it's active, you can enter an unlock password in **Set unlock password**. Not on Roku. See [Enabling Lock Down Mode on Touch Screen Devices](https://support.optisigns.com/hc/en-us/articles/30310366838803).
+- **Playback Control** - Lets viewers move forward, back or pause the playlist. Once it's active, you can set a timeout and choose whether videos autoplay and a navigation bar shows. Not on Roku. See [Manually Control Playlist Playback with OptiSigns](https://support.optisigns.com/hc/en-us/articles/4416704273811).
+- **Use External Storage** - Saves content to a USB drive or other storage. Leave the path empty to detect the drive automatically. Android devices and the Windows, Mac and Linux players.
+- **Proof of Play** - Sends playback data for proof of play reports. Not on Roku or the Web Player. See [Advanced: Proof of Play (or Playback Report)](https://support.optisigns.com/hc/en-us/articles/360058936513).
+- **Preload Playlist** - A playlist the device downloads in the background, so it plays at once when you switch to it. Not on Roku or web-based players.
+- **Brightness** - Sets the screen's brightness, from 0 to 100%.
+- **Volume** - Sets the volume, from 0 to 100%. Not on Apple TV or the Amazon Signage Stick.
+
+![Lower half of More settings on a Pro Player, with the Polling Interval button highlighted](https://support.optisigns.com/hc/article_attachments/58472009870227)
+
+- **Remote Control** - Lets you see and control the screen from the portal. Windows and Linux players and OptiSigns Android players. See [Remotely Control and Command OptiSigns Devices](https://support.optisigns.com/hc/en-us/articles/360055486554).
+- **Allow Remote Support** - Lets OptiSigns support restart, update and configure the device to fix issues, without asking you to approve each change. Choose **On**, **Off** or **Use Account Default**. It appears only on devices that are connected for remote support.
+- **AI Add-on** - Turns on Audience Intelligence with an OptiSigns AI camera, to measure who watches your screens. Android devices and the Windows and Linux players. See [Audience Intelligence (AI Camera) FAQs](https://support.optisigns.com/hc/en-us/articles/360058259834).
+- **Sensor Add-on** - Measures the impact of your screens with an OptiSigns IoT Sensor. The Windows, Mac and Linux players, BrightSign, the ChromeOS app and OptiSigns Android players. See [OptiSigns IoT Sensor Add-on - Quick Start](https://support.optisigns.com/hc/en-us/articles/13097501958291).
+- **External COM** - Connects the device to other equipment over a COM port. Not on Roku, Apple TV or web-based players. See [Event Logging and Analytics for External Communication (RS-232)](https://support.optisigns.com/hc/en-us/articles/17342932920211).
+- **Video Wall** - Joins screens into one video wall. Once it's active, click **Change** to pick a layout, and **Identify** to show the port labels on the screens. OptiSigns Pro, Pro Max and Pro Gen5 players only. See [Making a Video Wall with OptiSigns (Video Wall App)](https://support.optisigns.com/hc/en-us/articles/33382537925267).
+
+### Polling and Heartbeat Intervals
+
+Click the gear next to **Polling Interval** to open **Device Interval Configuration**.
+
+![Device Interval Configuration with Polling Interval and Heartbeat Interval fields](https://support.optisigns.com/hc/article_attachments/58471984817299)
+
+- **Polling Interval (seconds)** - How often the device checks for new content, from 4 to 86,400 seconds.
+- **Heartbeat Interval (seconds)** - How often the device checks in with OptiSigns, from 5 to 3,600 seconds. This decides how quickly the portal shows the screen as online or offline.
+
+Click **Save** to apply the new intervals, or **Cancel** to keep the current ones.
+
+### Device Additional Attributes, Extension Data and Device Info
+
+The three icons at the bottom of More open extra windows.
+
+Click the wrench icon to open **Device Additional Attributes**. Click **New Attribute** to add a name and a value of your own, up to 10 per screen. Apps such as Power BI filters and API integrations can use these values, so the same app can show different data on each screen. To learn more, see [How to Integrate API and Publish API Data via OptiSync](https://support.optisigns.com/hc/en-us/articles/22875592994195).
+
+![Device Additional Attributes window with the New Attribute button highlighted](https://support.optisigns.com/hc/article_attachments/58471984817939)
+
+Click the database icon to open **Device Extension Data**. It shows extra data that an integration has stored for this device. Click **Copy** to copy it, or **Edit** to change it. This icon appears only on plans that include it.
+
+![Device Extension Data window with no extension data](https://support.optisigns.com/hc/article_attachments/58472009873299)
+
+Click the info icon to open **Device Info**. It lists all of the device's details. Click **Copy JSON** to copy them, for example to share with our support team.
+
+![Device Info window listing the device's details, with identifiers blurred](https://support.optisigns.com/hc/article_attachments/58472009874195)
 
 ---
 
-## Navigating to Edit Screen
+## Save, Preview and Schedule
 
-Navigate to the [**Screens page**](https://app.optisigns.com/app/screenManagement)in OptiSigns portal → Find your desired screen → Click '**Edit**' or click the screen name:
+The buttons at the bottom of Edit Screen apply your changes.
 
-![](https://support.optisigns.com/hc/article_attachments/50178083707667)
+- **?** - Opens this article.
+- **Preview** - See your new content before you save it. See [How to Preview a Screen](https://support.optisigns.com/hc/en-us/articles/360035739414).
+- **Close** - Leave without saving. If you made changes, you'll be asked to keep editing or discard them.
+- **Schedule** - Pick a date and time for new content to go live, instead of right away. It's available after you change what the screen plays.
+- **Save** - Apply your changes.
 
-The Edit Screen window, shown below, will appear.
+Click the arrow next to **Save** for more commands.
 
----
+![Edit Screen footer with the arrow next to Save open, showing Identify Screen, Reboot and Refresh & Relaunch](https://support.optisigns.com/hc/article_attachments/58472009875859)
 
-## Edit Screen Options
+- **Identify Screen** - Shows the device's name and details on the screen for 30 seconds, so you can tell which screen is which.
+- **Reboot** - Restarts the device.
+- **Refresh & Relaunch** - Relaunches the OptiSigns app on the device.
 
-![](https://support.optisigns.com/hc/article_attachments/50178099581971)
+On OptiSigns players, these are the only three commands here. The rest are in the arrow at the end of the remote command buttons under **Advanced**. On other devices, this menu may list more commands.
 
-- **Device Name -** Name of your screen
-  - This will **not** be displayed on your screens. It is best used as a way for you to know which screen is being accessed.
-- **Tags -** These are free-form text fields that you can use to organize using a nomenclature that makes sense to your team.
-  - These help with organizing, searching, and managing screens efficiently. Tags are particularly useful when pushing content to multiple screens simultaneously.
-- **Type -** Select what will be bound to the screen
-  - **Asset**: This is a specific content type such as images, videos, or app instances i.e. Weather app or Designer app
-    - You can click on '**Change**' to change the Selected Asset
-    - When the '**Asset**' option is selected, you have the ability to choose from different scaling options - None, Fit, Stretch, or Zoom.
-  - **Playlist**:  Selecting this allows you to [Select a Playlist](https://support.optisigns.com/hc/en-us/articles/28295104605843) from the drop-down which will bind the screen to that playlist.
-    - A playlist is a grouping of assets and or nested playlists in a specific order.
-    - You can click on 'Go To' to go to the selected playlist. It will open a new window and display the playlist and its contents.
-  - **Schedule**: Selecting this allows you to [Select a Schedule](https://support.optisigns.com/hc/en-us/articles/360016981853) from the drop-down and designate a schedule you want the screen to follow.
-- **Scale** - Adjust how your selected content displays and fits to your screen with None, Fit, Stretch, or Zoom.
-  - **None:** Shows the image at its original size, centered.
-  - **Fit:** Fills as much of the screen as possible, without distortion. Bars may be present.
-  - **Stretch:** Fills the whole screen, with possible distortion.
-  - **Zoom:** Fills the whole screen by cropping the edges.
-- **Orientation** - Adjust the positioning of the content on your screen.
-  - **Landscape**: Default layout for most screens
-  - **Rotate 90 degrees**:  Rotates screen 90 degrees clockwise from landscape.
-  - **Rotate 180 degrees**: Rotates screen180 degrees clockwise from landscape.
-  - **Rotate 270 degrees**: Rotates 270 degrees clockwise from landscape.
+To learn more about scheduling content, see [Creating and Using Schedules with OptiSigns](https://support.optisigns.com/hc/en-us/articles/360016981853).
 
 ---
 
-## Advanced
+## Contact Support
 
-Clicking the **"Advanced"** option at the bottom of the Edit Screen window provides the options below.
-
-> **NOTE**
->
-> The available settings and their ordering in your Edit Screen options may vary depending on your hardware, pricing plan, and version of OptiSigns (1.0 or the Updated UI).
-
-![](https://support.optisigns.com/hc/article_attachments/50178083710099)
-
-- **Device Locations**
-  - **Location** - Set the device's location. This is tied to a city or address.
-  - **Functional Location** - Denotes where in your screen is placed, i.e. "Conference Room" or "Hallway"
-- **Connection Status**
-  - [**Show Downloading Status**](https://support.optisigns.com/hc/en-us/articles/12947300131731) - Set to show or hide downloading status on your screen
-  - [**Show Offline Indicator**](https://support.optisigns.com/hc/en-us/articles/12498801963027) - Show an icon on the screen when there's no network connection, this is useful if your screen have live content that need internet connection all the time.
-- **Background Type** - You can select a background for a consistent backdrop in situations where content may not fill the screen or if the content is not Scaled. You can choose from the following:
-  - Default
-  - Color
-  - Image
-  - Transparent
-- **Advanced Playlist Settings**
-  - [**Sync Play**](https://support.optisigns.com/hc/en-us/articles/4412065189267) - Synchronize playback timing across your screens.
-  - **Preload Assets in Playlist** - If checked, this will preload the assets in your playlist in the background. This is good for user experience, but if you have animation or dynamic content on your web page, you may want to disable this.
-  - [**Content Tag Rule**](https://support.optisigns.com/hc/en-us/articles/20879903340947-How-to-Use-Content-Tags-in-The-Playlist) **-** Enables you to mix and match content for different screens within the same playlist, greatly simplifying screen management.
-  - **Preload Playlist** - Preloads a specific playlist in the background, allowing for instant playback when that playlist is selected to display on the screen.
-- **Mute** - Check to mute your screen
-
----
-
-## More
-
-Clicking the **"More"** option under Advanced leads you to the options below.
-
-![](https://support.optisigns.com/hc/article_attachments/50178099584659)
-
-![](https://support.optisigns.com/hc/article_attachments/50178083720851)
-
-- [**Lock Down**](https://support.optisigns.com/hc/en-us/articles/30310366838803-Enabling-Lock-Down-Mode-on-Touch-Screen-Devices) - Hide OptiSigns controls and menu to prevent viewers from making changes to the app. If running Kiosk, viewers still can interact with Kiosk, but cannot use the menu or close app.
-- [**Playback Control**](https://support.optisigns.com/hc/en-us/articles/4416704273811)- Enable the viewer to navigate forward, backward, and pause the playlist.
-- [**Proof of Play**](https://support.optisigns.com/hc/en-us/articles/360058936513) - Send playback data to enable proof of play reporting.
-- **Brightness** - Controls the brightness of your screen.
-- **Volume** - Controls the volume of your screen.
-- [**Schedule Power, Volume, Brightness, mute**](https://support.optisigns.com/hc/en-us/articles/28598173096723-How-To-Create-and-Use-Operational-Schedules-HDMI-CEC-RS-232) - Schedule Device, TV power on/off, Volume, Brightness or when device should download new contents. This will largely depend on your devices and TV/Monitor selection.
-- **Polling Interval**
-  - **Polling Interval -** Controls how frequently the system checks for content updates, ensuring that the displayed content is always current and reflects any changes made to the source.
-  - **Heartbeat Interval -** Controls how frequently the system checks in to OptiSigns server. This determines whether your device will appear Online or Offline in the OptiSigns portal.
-- [**Remote Control**](https://support.optisigns.com/hc/en-us/articles/360055486554-Advanced-How-to-Remote-Troubleshooting-Control-Your-Device) - Remotely view what's on your screen or troubleshoot any issues.
-- [**AI Add-On**](https://support.optisigns.com/hc/en-us/articles/360058259834) - Enable OptiSigns AI camera to detect and collect data around passing foot traffic, or responsively display different content depending on the demographic of the viewers in front of your screen.
-- [**Sensor Add-On**](https://support.optisigns.com/hc/en-us/articles/13097501958291) - Activate OptiSigns IoT Sensor to measure the impact of your signs.
-- [**External COM**](https://support.optisigns.com/hc/en-us/articles/17342932920211-Event-logging-and-analytics-for-External-Communication-RS-232)- Enables communication with External Devices.
-
----
-
-## Device Additional Attributes
-
-To open the Device Additional Attributes window, click the **Wrench** icon at the bottom right of the window.
-
-![](https://support.optisigns.com/hc/article_attachments/50178099589523)
-
-This feature ties in to Power BI app filters and API gateways, allowing substitution of your merchantID and the API or filter's value. Click [here](https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-consume-API-and-publish-the-API-data-on-the-screen) to learn more about how to use this much-requested feature.
-
----
-
-## Device Info
-
-To view the **Device Info** tab, click the small **'i'** at the bottom right of your screen.
-
-![](https://support.optisigns.com/hc/article_attachments/46546363097491)
-
-This will open the **Device Info** window.
-
-![](https://support.optisigns.com/hc/article_attachments/50178099591059)
-
-This window provides information about your system in the form of Python lists and dictionaries, which you can utilize for your own purposes.
-
----
-
-## OptiSigns Player Specific Settings
-
-![](https://support.optisigns.com/hc/article_attachments/50178083723411)
-
-![](https://support.optisigns.com/hc/article_attachments/50178083724691)
-
-![](https://support.optisigns.com/hc/article_attachments/50178099594515)
-
-> **Note:** If you are not using an OptiSigns Player (OptiStick, Pro, or ProMax) these features will not be shown in your options.
-
-[**Operational Schedule**](https://support.optisigns.com/hc/en-us/articles/28598173096723)- Schedule TV power on/off times and control volume and brightness.
-
-[**Background Music**](https://support.optisigns.com/hc/en-us/articles/40671590645651-How-to-Play-Licensed-Background-Music-on-Digital-Signs-with-OptiSound) - Setup your screen to play Background Music through the OptiSound add-on.
-
-[**Remote Commands**](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices) **-** Executes remote commands like rebooting, taking screenshots, adding Wi-Fi, and more.
-
-[**Video Wall**](https://support.optisigns.com/hc/en-us/articles/33382537925267-Making-a-Video-Wall-with-OptiSigns-Video-Wall-App)- Only available on OptiSigns Pro or ProMax player under the Advanced section, the Video Wall option enables the Video Wall app for creating multi-screen video walls.
-
----
-
-## More Remote Command Options
-
-![](https://support.optisigns.com/hc/article_attachments/50178099601043)
-
-Explore more about executing remote commands on Android by [clicking here](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices), and for Windows, [click here.](https://support.optisigns.com/hc/en-us/articles/360055486554-Remotely-Control-and-Command-OptiSigns-Devices)
-
----
-
-## Final Options
-
-At the bottom of the window, you will see several options, including **Help, Preview, Close, Schedule, Save,** and an arrow leading to **Identify Screen**.
-
-![](https://support.optisigns.com/hc/article_attachments/46546363119763)
-
-- **Help -** This leads you here, to this article. Hello!
-- **Preview** - Lets you check out the settings you've selected on the chosen screen, without saving it. See our article on [**How to Preview a Screen**](https://support.optisigns.com/hc/en-us/articles/360035739414-How-to-Preview-a-Screen) for more information about this feature.
-- **Close -** Leaves the Edit Screen window without saving your work.
-- **Schedule** - This lets you see the schedule you have the screen on quickly. *Only clickable when a schedule is selected above.*
-- **Identify Screen** - Displays information on the screen for 30 seconds, displaying the Device name and other specific data for identification or troubleshooting purposes.
-
-## That's It!
-
-Click **Save** when you are completed; otherwise, you will lose all changes.
+Visit the [OptiSigns Help Center](https://support.optisigns.com/hc/en-us) or contact [support@optisigns.com](mailto:support@optisigns.com) for additional help with Edit Screen.
 
 ---
 
