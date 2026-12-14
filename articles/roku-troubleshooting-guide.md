@@ -4,16 +4,29 @@ article_id: 28421615261971
 url: https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide
 section: "Roku"
 category: "Troubleshooting"
-updated_at: 2026-11-25T17:32:44Z
+updated_at: 2026-12-14T18:23:22Z
 ---
 
 # Roku Troubleshooting guide
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/28421615261971-Roku-Troubleshooting-guide
 
-### IMPORTANT NOTE:
+### IMPORTANT NOTE (Updated 12/26):
 
-Updated Sep 2023. After version 12.0.0 updates, Roku is enforcing stricter to power management & screensaver.
+**OptiSigns app version 1.1.19** ***can no longer be unpaired from the screen directly**.* **To unpair the screen, follow these instructions.**
+
+Go to the OptiSigns portal **Screens** page and click the **Three Dot Icon** next to the screen:
+![](https://support.optisigns.com/hc/article_attachments/58592705238931)
+
+You'll then need to click **Remove**. This will bring up the **Delete Screen** popup.
+
+![](https://support.optisigns.com/hc/article_attachments/58592721336723)
+
+Type **DELETE** to confirm, then hit the **Delete** button. Your screen will be unpaired.
+
+## Post Version 12.0.0 Update Notice:
+
+After version 12.0.0 updates, Roku is enforcing stricter to power management & screensaver.
 
 Roku platform has a lot of restrictions. **In short, if you just need to display static menus or simple slideshows, and don't mind spending sometime setting it up, then it's OK.**
 

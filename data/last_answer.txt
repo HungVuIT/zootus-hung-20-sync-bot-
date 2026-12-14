@@ -1,13 +1,16 @@
-17:42:11 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
-17:42:11 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+19:14:18 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
+19:14:18 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+19:14:25 WARNING generate_content failed (503); retry 1/3 in 5s
+19:17:22 WARNING generate_content failed (503); retry 2/3 in 10s
 Q: How do I add a YouTube video?
 
-To display a YouTube video on OptiSigns, you can use the **Embed App** or the **Streaming App**:
+To add a YouTube video in OptiSigns, you can use the **Embed App** or **Streaming App**:
 
-1. Log in to the portal at [app.optisigns.com](https://app.optisigns.com/).
-2. Go to **Files/Assets**, click **Apps**, and select **Embed** (or **Streaming App**).
-3. Enter a **Name** for your asset and paste your YouTube embed code or streaming URL.
-4. Click **Save**, then assign the created asset to your screen, playlist, or schedule.
+* Log in to the OptiSigns portal at [app.optisigns.com](https://app.optisigns.com/).
+* Navigate to **Files/Assets** and click **Apps**.
+* Search for and select **Embed** (to use YouTube's embed code) or **Streaming App**.
+* Enter a **Name** for your asset and paste your YouTube embed code or URL into the field.
+* Click **Save**, then assign the asset to your desired screen, playlist, or schedule.
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360035815114-How-to-use-Embed-App
 Article URL: https://support.optisigns.com/hc/en-us/articles/16364134190355-How-to-use-Streaming-App-with-OptiSigns
