@@ -1,20 +1,20 @@
 {
-  "run_at": "2026-12-14T19:14:17+00:00",
-  "duration_s": 7.6,
+  "run_at": "2026-12-15T23:05:56+00:00",
+  "duration_s": 20.1,
   "scraped": 100,
-  "added": 0,
-  "updated": 1,
-  "skipped": 99,
-  "removed": 0,
+  "added": 13,
+  "updated": 3,
+  "skipped": 84,
+  "removed": 13,
   "failed": 0,
-  "embedded_files": 1,
-  "embedded_chunks_est": 2,
+  "embedded_files": 16,
+  "embedded_chunks_est": 38,
   "store": {
     "name": "fileSearchStores/optibotkb-f1z0zlwv85nu",
     "active_documents": 100,
     "pending_documents": null,
     "failed_documents": null,
-    "size_bytes": 891117
+    "size_bytes": 843661
   },
   "chunking": {
     "max_tokens_per_chunk": 400,

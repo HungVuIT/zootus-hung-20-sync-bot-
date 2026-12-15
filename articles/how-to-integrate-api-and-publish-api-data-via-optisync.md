@@ -4,7 +4,7 @@ article_id: 22875592994195
 url: https://support.optisigns.com/hc/en-us/articles/22875592994195-How-to-Integrate-API-and-Publish-API-Data-via-OptiSync
 section: "Enterprise App & API Integrations"
 category: "Advanced Features"
-updated_at: 2026-12-04T20:39:37Z
+updated_at: 2026-12-15T15:54:47Z
 ---
 
 # How to Integrate API and Publish API Data via OptiSync
@@ -129,7 +129,7 @@ Click the **Add Request** button, it will launch the window for you to configure
 - **Post-request -** An optional piece of code which modifies the data received from the request. For example, if the data you receive is not exactly how you want it displayed, you can write a bit of code to modify it according to your digital display needs.
 - **Enable Webhook -** Generates a webhook link and an associated token. This webhook can be used to notify us of a change in the data, which will refresh the API request and update your screens automatically.
 - **Enable this Request** - Set the status of the API request.
-- **Enable Static IP** -Allows you to route this request through a fixed IP for those APIs which require whitelisting on your organization's firewall. That IP is 178.128.134.248 - with this checked, you'll need to whitelist this IP.
+- **Enable Static IP** -Allows you to route this request through a fixed IP for those APIs which require whitelisting on your organization's firewall. With this checked, the request comes from one of these IPs, so you'll need to whitelist all of them: 34.86.106.137, 34.186.56.144, 35.245.240.237 and 136.70.141.166.
 
 To test the request, we'll need to configure the header. This is where the Keystore comes in. In the second box, type **Bearer {{apiKeystore.<<key>>}}**, where *Bearer* is the type of token and *{{apiKeystore.<<key>>}}* pulls the token stored in the Keystore. In this example, we'll use the name "clover" as referenced above.
 

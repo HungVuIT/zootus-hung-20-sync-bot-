@@ -4,7 +4,7 @@ article_id: 360037965133
 url: https://support.optisigns.com/hc/en-us/articles/360037965133-How-to-Use-RSS-feeds-with-OptiSigns
 section: "News & RSS"
 category: "Apps & Integrations"
-updated_at: 2026-11-25T18:09:34Z
+updated_at: 2026-12-15T15:54:46Z
 ---
 
 # How to Use RSS feeds with OptiSigns
@@ -67,7 +67,7 @@ You can click Advanced and set:
 
 - Publish Order: Choose which order you'd like to RSS feed to publish in, between Latest First and Oldest First.
 - Continue Playing Content in Playlist: In the playlist, the RSS feed app plays 10 items in the 1st round, and it will start with #11 item in the 2nd round.
-- Enable Static IP: Allows you to route this request through a fixed IP for those APIs which require whitelisting on your organization's firewall. That IP is 178.128.134.248 - with this checked, you'll need to whitelist this IP.
+- Enable Static IP: Allows you to route this request through a fixed IP for those APIs which require whitelisting on your organization's firewall. With this checked, the request comes from one of these IPs, so you'll need to whitelist all of them: 34.86.106.137, 34.186.56.144, 35.245.240.237 and 136.70.141.166.
 
 Click **Save**.
 
