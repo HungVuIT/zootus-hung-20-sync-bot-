@@ -7,6 +7,10 @@
     "chunks_est": 2,
     "content_hash": "e77a7829652ef04e1f427cbc6e7a8c64afe874c0a2cf57add354bb330852c8b8"
   },
+  "advanced-security-managing-user-roles": {
+    "chunks_est": 3,
+    "content_hash": "e4c443898c1ff6c4cf9bde81a04d792c4eea5310c9d7cde28fe610ab9e28d8a3"
+  },
   "ai-tools-in-optisigns-optibot-ai-designer-optidev-and-the-ai-connector": {
     "chunks_est": 5,
     "content_hash": "36cd63e40712ae57e0ff447cd047db7dfa6cd952d72f9f08cdccc2f1a03117c3"
@@ -195,10 +199,6 @@
     "chunks_est": 2,
     "content_hash": "a072fe2d1055b41f26d22152958538caa0fa74343df89c1664c39f6050ef0343"
   },
-  "how-to-use-the-25live-app": {
-    "chunks_est": 7,
-    "content_hash": "9448ccdb1a696e9b02d1cd68687bd6ce32db9a50e4a97922369e27be83eb033d"
-  },
   "how-to-use-the-advanced-website-app": {
     "chunks_est": 5,
     "content_hash": "523a2b03af2d5995efb6c385fdecf41443fc84f4a8fce60a2518f5b506d7904b"
@@ -246,6 +246,10 @@
   "how-to-use-the-techcrunch-news-app": {
     "chunks_est": 2,
     "content_hash": "f0c4b18d399b72439a90542a72a0af63e91be023ddfb05c24bc3dcf84de7dca7"
+  },
+  "how-to-use-the-twitch-app": {
+    "chunks_est": 2,
+    "content_hash": "60327a80a2d4d99b03240a93fb76c49d7e3f7a6d15905edda6082756f47df771"
   },
   "how-to-use-the-video-stream-app": {
     "chunks_est": 1,
@@ -330,10 +334,6 @@
   "resolve-autostart-issues-on-your-android-tv-devices": {
     "chunks_est": 1,
     "content_hash": "b8fd089d1d05713d1a2006b95b550bdd1be949bdf95235c6cd0d382941476486"
-  },
-  "roku-release-notes-limitation": {
-    "chunks_est": 1,
-    "content_hash": "e9ec6f91a9d0a28911546b737450f3e452820b4d3496d035a68b8bbaeffbd006"
   },
   "roku-troubleshooting-guide": {
     "chunks_est": 2,

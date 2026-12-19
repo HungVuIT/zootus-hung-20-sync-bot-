@@ -1,18 +1,19 @@
-09:36:31 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
-09:36:31 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+09:12:54 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
+09:12:54 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+09:13:03 WARNING generate_content failed (503); retry 1/3 in 5s
+09:14:58 WARNING generate_content failed (503); retry 2/3 in 10s
 Q: How do I add a YouTube video?
 
-To add YouTube content to your screens, follow these steps:
+To add YouTube content to your screens using OptiSigns:
 
-* Log in to the OptiSigns portal at [app.optisigns.com](https://app.optisigns.com/).
-* Go to **Files/Assets** and click on **Apps**.
-* Search for and select the **YouTube Playlist** app.
-* Enter a **Name** for your asset and paste your link into the **URL** field.
-* Configure optional settings (such as **Caption** or **Shuffle**) and click **Save**.
+1. Log in to the [OptiSigns Portal](https://app.optisigns.com/).
+2. Go to **Files/Assets**, then click **Apps**.
+3. Search for and select the **YouTube Playlist** app.
+4. Enter an asset **Name**, paste your YouTube URL, configure optional settings (such as Captions or Shuffle), and click **Save**.
+5. Assign your new YouTube asset to a screen, playlist, or schedule from the **Screens** tab.
 
-Once saved, you can assign your YouTube asset directly to your screens, playlists, or schedules.
-
-Article URL: https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns
+Article URL:
+- https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns
 
 Grounding sources:
   - how-to-use-the-youtube-playlist-app-with-optisigns.md
