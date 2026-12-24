@@ -4,7 +4,7 @@ article_id: 360047275934
 url: https://support.optisigns.com/hc/en-us/articles/360047275934-Whitelist-OptiSigns-IP-Addresses-Ports
 section: "Networking"
 category: "Troubleshooting"
-updated_at: 2026-12-15T03:06:34Z
+updated_at: 2026-12-23T17:50:20Z
 ---
 
 # Whitelist OptiSigns IP Addresses & Ports
@@ -130,12 +130,11 @@ download.optisigns-cdn.com
 If your firewall only works with IP addresses, allow this list. It covers the OptiSigns servers that use fixed IP addresses:
 
 ```
-107.178.252.203
-35.190.19.133
-136.82.86.165
-34.49.170.136
-136.81.137.189
-34.54.220.73
+8.233.211.43
+34.110.236.187
+34.117.213.134
+136.81.206.238
+136.68.167.216
 34.96.89.228
 162.243.189.2
 67.199.248.12
@@ -199,7 +198,7 @@ engage-admin.optisigns.com
 
 ```
 graphql-gateway.optisigns.com
-136.81.17.113
+34.49.172.37
 ```
 
 ---
@@ -276,14 +275,14 @@ First, check that your firewall allows every address in Option 1 or Option 2. If
 
 If your security team needs to know why each address is on the list:
 
-- **api.optisignsapp.com, api.optisigns.com and api-prod-2 to api-prod-5 (107.178.252.203)** - The OptiSigns service your screens talk to.
-- **ws-prod-1 to ws-prod-3 (35.190.19.133, 136.82.86.165)** - The live connection that pushes content changes to your screens.
-- **smallapp.optisigns.com and smallapp-api.prod.optisignsapp.com (34.49.170.136)** - Apps and file downloads.
-- **analytic-api.optisignsapp.com (34.49.170.136)** - Proof-of-play and screen analytics.
+- **api.optisignsapp.com, api.optisigns.com and api-prod-2 to api-prod-5 (8.233.211.43)** - The OptiSigns service your screens talk to.
+- **ws-prod-1 to ws-prod-3 (34.110.236.187)** - The live connection that pushes content changes to your screens.
+- **smallapp.optisigns.com and smallapp-api.prod.optisignsapp.com (34.117.213.134)** - Apps and file downloads.
+- **analytic-api.optisignsapp.com (34.117.213.134)** - Proof-of-play and screen analytics.
 - **media.optisigns-cdn.com, signagecloud-prd.nyc3.cdn.digitaloceanspaces.com and cdn.optisigns.com** - Your uploaded files and shared player files.
 - **links.optisigns.com (67.199.248.12, 67.199.248.13)** - Download, update and share links.
-- **app.optisigns.com, app1.optisigns.com (34.54.220.73) and static.optisigns.com** - The OptiSigns portal.
-- **prd-api-1 and prd-api-2 (136.81.137.189)** - The portal's services.
+- **app.optisigns.com, app1.optisigns.com (136.68.167.216) and static.optisigns.com** - The OptiSigns portal.
+- **prd-api-1 and prd-api-2 (136.81.206.238)** - The portal's services.
 - **auth.optisigns.com, identitytoolkit.googleapis.com and securetoken.googleapis.com** - Logging in.
 - **smallapp-request-apis, canvas, canvas-v3, design and social-player** - Data sources, the Designer, the AI Designer, social media apps and the audit log.
 - **transforge-api.optisigns.com (34.96.89.228)** - File uploads.
