@@ -1,14 +1,14 @@
-10:31:30 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
-10:31:30 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
+09:58:21 INFO    Using existing File Search store fileSearchStores/optibotkb-f1z0zlwv85nu (optibot-kb)
+09:58:21 WARNING Direct use of automatic function calling (AFC) in Models.generate_content is not recommended. Instead, we recommend to use AFC in Chat.send_message. Similarly, direct use of AFC in Models.generate_content_stream is not recommended. Instead, we recommend to use AFC in Chat.send_message_stream.
 Q: How do I add a YouTube video?
 
-To add YouTube content to your OptiSigns account, follow these steps:
+To add a YouTube video or playlist to OptiSigns, follow these steps:
 
-* Log in to the portal at [app.optisigns.com](https://app.optisigns.com/).
+* Log in to the OptiSigns portal at [app.optisigns.com](https://app.optisigns.com/).
 * Go to **Files/Assets** and click **Apps**.
 * Search for and select the **YouTube Playlist** app.
-* Enter a **Name** for the asset, paste your YouTube link into the **URL** field, and configure settings like Caption or Shuffle.
-* Click **Save**, then assign the created asset to your Screen, Playlist, or Schedule.
+* Enter a **Name** for the asset and paste your YouTube link into the **URL** field.
+* Configure optional settings (such as Captions or Shuffle) and click **Save**.
 
 Article URL: https://support.optisigns.com/hc/en-us/articles/360059386254-How-to-Use-the-YouTube-Playlist-App-with-OptiSigns
 
